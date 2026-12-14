@@ -41,7 +41,7 @@
   "author": "Don Pucik",
   "license": "MIT",
   "dependencies": {
-    "fflate": "^0.8.3",
+    "fflate": "^0.8.4",
     "i18next": "^27.2.11"
   }
 }
