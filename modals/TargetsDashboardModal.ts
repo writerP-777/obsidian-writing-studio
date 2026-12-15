@@ -165,7 +165,7 @@ export class TargetsDashboardModal extends Modal {
     );
 
     filtered.sort((a, b) => {
-      let av: string | number = 0, bv: string | number = 0;
+      let av: string | number, bv: string | number;
       switch (this.sortCol) {
         case 'title': av = a.title.toLowerCase(); bv = b.title.toLowerCase(); break;
         case 'type': av = a.type ?? ''; bv = b.type ?? ''; break;
