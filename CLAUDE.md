@@ -96,7 +96,7 @@ Attach these as individual binary files to the GitHub Release — NOT in a zip:
 
 ## Release Preflight
 
-Before tagging any release, run `/release-check <version>`. Do not tag until all nine checks pass:
+Before tagging any release, run `/release-check <version>`. Do not tag until all twelve checks pass:
 
 1. CHANGELOG.md contains a `## [version]` heading matching the tag exactly
 2. The tag contains no v prefix (correct: `2.4.5`, wrong: `v2.4.5`)
@@ -107,6 +107,9 @@ Before tagging any release, run `/release-check <version>`. Do not tag until all
 7. versions.json top entry key matches the tag exactly
 8. README.md contains `**Version X.Y.Z**` matching the tag
 9. Current branch is named `release/X.Y.Z`
+10. No `eslint-disable` comment for `no-deprecated` anywhere in `src/`, `modals/` or `main.ts`
+11. CONTEXT.md "current version" line matches the tag exactly
+12. No stale previous-version markers: the previous version string appears nowhere outside the allowlist in `.claude/commands/release-check.md`
 
 ## Post-release Checklist
 
