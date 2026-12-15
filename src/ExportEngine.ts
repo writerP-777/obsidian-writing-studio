@@ -926,7 +926,7 @@ ${bodies.join('\n<hr>\n')}
           ? t('exportEngine.pdfPinnedEngineMissing', { engine: pdf.engine })
           : t('exportEngine.pdfEngineMissingHint');
       }
-      throw new Error(`Pandoc export failed: ${raw}\n${hint}`);
+      throw new Error(`Pandoc export failed: ${raw}\n${hint}`, { cause: e });
     } finally {
       // Remove the temp files outright — trashing them accumulated a .tmp.md
       // in .trash/ on every pandoc export

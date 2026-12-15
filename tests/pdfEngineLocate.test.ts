@@ -6,6 +6,8 @@ import { InMemoryVaultFiles } from './inMemoryVaultFiles';
 // probe-validated command is the one actually invoked (#344).
 const mockExec = {
   existing: new Set<string>(),
+  // Commands that answer a `--version` probe but fail when actually run.
+  failingRuns: new Map<string, Error>(),
   calls: [] as { cmd: string; args: readonly string[] }[],
 };
 
@@ -16,7 +18,10 @@ jest.mock('child_process', () => ({
     cb: (err: Error | null, out?: { stdout: string; stderr: string }) => void,
   ): void => {
     mockExec.calls.push({ cmd, args });
-    if (mockExec.existing.has(cmd)) {
+    const runError = args[0] === '--version' ? undefined : mockExec.failingRuns.get(cmd);
+    if (runError) {
+      cb(runError);
+    } else if (mockExec.existing.has(cmd)) {
       cb(null, { stdout: 'ok', stderr: '' });
     } else {
       cb(new Error(`spawn ${cmd} ENOENT`));
@@ -26,6 +31,7 @@ jest.mock('child_process', () => ({
 
 beforeEach(() => {
   mockExec.existing.clear();
+  mockExec.failingRuns.clear();
   mockExec.calls.length = 0;
 });
 
@@ -176,6 +182,22 @@ describe('PDF export invokes the probe-validated binary (#344)', () => {
     const { engine } = makeEngine({ pdfEngine: 'xelatex' });
     mockExec.existing.add('pandoc');
     await expect(engine.export(pdfOpts())).rejects.toThrow(/xelatex/);
+  });
+
+  it('keeps the failure message and attaches the original error as its cause', async () => {
+    const { engine } = makeEngine();
+    mockExec.existing.add('pandoc');
+    mockExec.existing.add('/Library/TeX/texbin/pdflatex');
+    const original = new Error('pandoc: boom');
+    mockExec.failingRuns.set('pandoc', original);
+
+    const failure = await engine.export(pdfOpts()).then(
+      () => undefined,
+      (e: unknown) => e,
+    );
+    expect(failure).toBeInstanceOf(Error);
+    expect((failure as Error).message.startsWith('Pandoc export failed: pandoc: boom\n')).toBe(true);
+    expect((failure as Error & { cause?: unknown }).cause).toBe(original);
   });
 });
 
