@@ -3306,9 +3306,11 @@ var en_default = {
       sprint: "Sprint",
       sprintReady: "Ready \xB7 {{minutes}}m",
       sprintRunning: "Sprint running",
-      quickStart: "Quick start: {{minutes}} minutes",
+      quickStart_one: "Quick start: {{count}} minute",
+      quickStart_other: "Quick start: {{count}} minutes",
       moreActions: "More actions",
-      sprintReadyGoal: "Ready \xB7 {{words}} words"
+      sprintReadyGoal_one: "Ready \xB7 {{count}} word",
+      sprintReadyGoal_other: "Ready \xB7 {{count}} words"
     },
     toggleCounts: "Show document counts",
     fsEmpty: "This project folder has no documents yet. Files added to it appear here automatically.",
@@ -3442,19 +3444,24 @@ var en_default = {
   },
   sprint: {
     alreadyRunning: "A sprint is already running. Stop it before starting a new one.",
-    started: "Sprint started: {{minutes}} minutes",
+    started_one: "Sprint started: {{count}} minute",
+    started_other: "Sprint started: {{count}} minutes",
     complete: "Sprint complete! Great work.",
-    words: "+{{n}} words",
+    words_one: "+{{count}} word",
+    words_other: "+{{count}} words",
     header: "Writing sprint",
     startTitle: "Start sprint",
     pauseTitle: "Pause sprint",
     resumeTitle: "Resume sprint",
     stopTitle: "Stop sprint",
-    startedGoal: "Sprint started. Goal: {{words}} words",
-    goalReached: "Word goal reached: {{words}} words.",
+    startedGoal_one: "Sprint started. Goal: {{count}} word",
+    startedGoal_other: "Sprint started. Goal: {{count}} words",
+    goalReached_one: "Word goal reached: {{count}} word.",
+    goalReached_other: "Word goal reached: {{count}} words.",
     wordsOfGoal: "{{n}} / {{goal}} words",
     finished: "Finished",
-    finishedStats: "+{{n}} words \xB7 {{minutes}} min",
+    finishedStats_one: "+{{count}} word \xB7 {{minutes}} min",
+    finishedStats_other: "+{{count}} words \xB7 {{minutes}} min",
     viewSummary: "View summary",
     close: "Close"
   },
@@ -4232,9 +4239,11 @@ var zh_default = {
       sprint: "\u51B2\u523A",
       sprintReady: "\u5C31\u7EEA \xB7 {{minutes}}\u5206\u949F",
       sprintRunning: "\u51B2\u523A\u8FDB\u884C\u4E2D",
-      quickStart: "\u5FEB\u901F\u5F00\u59CB\uFF1A{{minutes}}\u5206\u949F",
+      quickStart_one: "\u5FEB\u901F\u5F00\u59CB\uFF1A{{count}}\u5206\u949F",
+      quickStart_other: "\u5FEB\u901F\u5F00\u59CB\uFF1A{{count}}\u5206\u949F",
       moreActions: "\u66F4\u591A\u64CD\u4F5C",
-      sprintReadyGoal: "\u5C31\u7EEA \xB7 {{words}}\u4E2A\u5B57"
+      sprintReadyGoal_one: "\u5C31\u7EEA \xB7 {{count}}\u4E2A\u5B57",
+      sprintReadyGoal_other: "\u5C31\u7EEA \xB7 {{count}}\u4E2A\u5B57"
     },
     toggleCounts: "\u663E\u793A\u6587\u6863\u6570\u91CF",
     fsEmpty: "\u6B64\u9879\u76EE\u6587\u4EF6\u5939\u8FD8\u6CA1\u6709\u6587\u6863\u3002\u6DFB\u52A0\u5230\u5176\u4E2D\u7684\u6587\u4EF6\u4F1A\u81EA\u52A8\u663E\u793A\u5728\u8FD9\u91CC\u3002",
@@ -4368,19 +4377,24 @@ var zh_default = {
   },
   sprint: {
     alreadyRunning: "\u5DF2\u6709\u4E00\u4E2A\u51B2\u523A\u6B63\u5728\u8FDB\u884C\u3002\u8BF7\u5148\u505C\u6B62\u5B83\uFF0C\u518D\u5F00\u59CB\u65B0\u7684\u51B2\u523A\u3002",
-    started: "\u5199\u4F5C\u51B2\u523A\u5DF2\u5F00\u59CB\uFF1A{{minutes}} \u5206\u949F",
+    started_one: "\u5199\u4F5C\u51B2\u523A\u5DF2\u5F00\u59CB\uFF1A{{count}} \u5206\u949F",
+    started_other: "\u5199\u4F5C\u51B2\u523A\u5DF2\u5F00\u59CB\uFF1A{{count}} \u5206\u949F",
     complete: "\u51B2\u523A\u5B8C\u6210\uFF01\u5E72\u5F97\u597D\u3002",
-    words: "+{{n}} \u4E2A\u5B57",
+    words_one: "+{{count}} \u4E2A\u5B57",
+    words_other: "+{{count}} \u4E2A\u5B57",
     header: "\u5199\u4F5C\u51B2\u523A",
     pauseTitle: "\u6682\u505C\u51B2\u523A",
     stopTitle: "\u505C\u6B62\u51B2\u523A",
     startTitle: "\u5F00\u59CB\u51B2\u523A",
     resumeTitle: "\u7EE7\u7EED\u51B2\u523A",
-    startedGoal: "\u5199\u4F5C\u51B2\u523A\u5DF2\u5F00\u59CB\u3002\u76EE\u6807\uFF1A{{words}} \u4E2A\u5B57",
-    goalReached: "\u5DF2\u8FBE\u5230\u5B57\u6570\u76EE\u6807\uFF1A{{words}} \u4E2A\u5B57\u3002",
+    startedGoal_one: "\u5199\u4F5C\u51B2\u523A\u5DF2\u5F00\u59CB\u3002\u76EE\u6807\uFF1A{{count}} \u4E2A\u5B57",
+    startedGoal_other: "\u5199\u4F5C\u51B2\u523A\u5DF2\u5F00\u59CB\u3002\u76EE\u6807\uFF1A{{count}} \u4E2A\u5B57",
+    goalReached_one: "\u5DF2\u8FBE\u5230\u5B57\u6570\u76EE\u6807\uFF1A{{count}} \u4E2A\u5B57\u3002",
+    goalReached_other: "\u5DF2\u8FBE\u5230\u5B57\u6570\u76EE\u6807\uFF1A{{count}} \u4E2A\u5B57\u3002",
     wordsOfGoal: "{{n}} / {{goal}} \u4E2A\u5B57",
     finished: "\u5DF2\u7ED3\u675F",
-    finishedStats: "+{{n}} \u4E2A\u5B57 \xB7 {{minutes}} \u5206\u949F",
+    finishedStats_one: "+{{count}} \u4E2A\u5B57 \xB7 {{minutes}} \u5206\u949F",
+    finishedStats_other: "+{{count}} \u4E2A\u5B57 \xB7 {{minutes}} \u5206\u949F",
     viewSummary: "\u67E5\u770B\u6458\u8981",
     close: "\u5173\u95ED"
   },
@@ -5174,9 +5188,11 @@ var hi_default = {
       sprint: "\u0938\u094D\u092A\u094D\u0930\u093F\u0902\u091F",
       sprintReady: "\u0924\u0948\u092F\u093E\u0930 \xB7 {{minutes}} \u092E\u093F",
       sprintRunning: "\u0938\u094D\u092A\u094D\u0930\u093F\u0902\u091F \u091A\u093E\u0932\u0942",
-      quickStart: "\u0924\u094D\u0935\u0930\u093F\u0924 \u0936\u0941\u0930\u0941\u0906\u0924: {{minutes}} \u092E\u093F\u0928\u091F",
+      quickStart_one: "\u0924\u094D\u0935\u0930\u093F\u0924 \u0936\u0941\u0930\u0941\u0906\u0924: {{count}} \u092E\u093F\u0928\u091F",
+      quickStart_other: "\u0924\u094D\u0935\u0930\u093F\u0924 \u0936\u0941\u0930\u0941\u0906\u0924: {{count}} \u092E\u093F\u0928\u091F",
       moreActions: "\u0905\u0927\u093F\u0915 \u0915\u094D\u0930\u093F\u092F\u093E\u090F\u0901",
-      sprintReadyGoal: "\u0924\u0948\u092F\u093E\u0930 \xB7 {{words}} \u0936\u092C\u094D\u0926"
+      sprintReadyGoal_one: "\u0924\u0948\u092F\u093E\u0930 \xB7 {{count}} \u0936\u092C\u094D\u0926",
+      sprintReadyGoal_other: "\u0924\u0948\u092F\u093E\u0930 \xB7 {{count}} \u0936\u092C\u094D\u0926"
     },
     toggleCounts: "\u0926\u0938\u094D\u0924\u093E\u0935\u0947\u091C\u093C \u0938\u0902\u0916\u094D\u092F\u093E \u0926\u093F\u0916\u093E\u090F\u0901",
     fsEmpty: "\u0907\u0938 \u092A\u094D\u0930\u094B\u091C\u0947\u0915\u094D\u091F \u092B\u093C\u094B\u0932\u094D\u0921\u0930 \u092E\u0947\u0902 \u0905\u092D\u0940 \u0915\u094B\u0908 \u0926\u0938\u094D\u0924\u093E\u0935\u0947\u091C\u093C \u0928\u0939\u0940\u0902 \u0939\u0948\u0964 \u0907\u0938\u092E\u0947\u0902 \u091C\u094B\u0921\u093C\u0940 \u0917\u0908 \u092B\u093C\u093E\u0907\u0932\u0947\u0902 \u092F\u0939\u093E\u0901 \u0905\u092A\u0928\u0947 \u0906\u092A \u0926\u093F\u0916\u093E\u0908 \u0926\u0947\u0924\u0940 \u0939\u0948\u0902\u0964",
@@ -5310,19 +5326,24 @@ var hi_default = {
   },
   sprint: {
     alreadyRunning: "\u090F\u0915 \u0938\u094D\u092A\u094D\u0930\u093F\u0902\u091F \u092A\u0939\u0932\u0947 \u0938\u0947 \u091A\u0932 \u0930\u0939\u093E \u0939\u0948\u0964 \u0928\u092F\u093E \u0936\u0941\u0930\u0942 \u0915\u0930\u0928\u0947 \u0938\u0947 \u092A\u0939\u0932\u0947 \u0909\u0938\u0947 \u0930\u094B\u0915\u0947\u0902\u0964",
-    started: "\u0932\u0947\u0916\u0928 \u0938\u094D\u092A\u094D\u0930\u093F\u0902\u091F \u0936\u0941\u0930\u0942 \u0939\u0941\u0906: {{minutes}} \u092E\u093F\u0928\u091F",
+    started_one: "\u0932\u0947\u0916\u0928 \u0938\u094D\u092A\u094D\u0930\u093F\u0902\u091F \u0936\u0941\u0930\u0942 \u0939\u0941\u0906: {{count}} \u092E\u093F\u0928\u091F",
+    started_other: "\u0932\u0947\u0916\u0928 \u0938\u094D\u092A\u094D\u0930\u093F\u0902\u091F \u0936\u0941\u0930\u0942 \u0939\u0941\u0906: {{count}} \u092E\u093F\u0928\u091F",
     complete: "\u0938\u094D\u092A\u094D\u0930\u093F\u0902\u091F \u092A\u0942\u0930\u093E! \u0936\u093E\u0928\u0926\u093E\u0930 \u0915\u093E\u092E\u0964",
-    words: "+{{n}} \u0936\u092C\u094D\u0926",
+    words_one: "+{{count}} \u0936\u092C\u094D\u0926",
+    words_other: "+{{count}} \u0936\u092C\u094D\u0926",
     header: "\u0932\u0947\u0916\u0928 \u0938\u094D\u092A\u094D\u0930\u093F\u0902\u091F",
     pauseTitle: "\u0938\u094D\u092A\u094D\u0930\u093F\u0902\u091F \u0930\u094B\u0915\u0947\u0902",
     stopTitle: "\u0938\u094D\u092A\u094D\u0930\u093F\u0902\u091F \u092C\u0902\u0926 \u0915\u0930\u0947\u0902",
     startTitle: "\u0938\u094D\u092A\u094D\u0930\u093F\u0902\u091F \u0936\u0941\u0930\u0942 \u0915\u0930\u0947\u0902",
     resumeTitle: "\u0938\u094D\u092A\u094D\u0930\u093F\u0902\u091F \u091C\u093E\u0930\u0940 \u0930\u0916\u0947\u0902",
-    startedGoal: "\u0938\u094D\u092A\u094D\u0930\u093F\u0902\u091F \u0936\u0941\u0930\u0942 \u0939\u0941\u0906\u0964 \u0932\u0915\u094D\u0937\u094D\u092F: {{words}} \u0936\u092C\u094D\u0926",
-    goalReached: "\u0936\u092C\u094D\u0926 \u0932\u0915\u094D\u0937\u094D\u092F \u092A\u0942\u0930\u093E \u0939\u0941\u0906: {{words}} \u0936\u092C\u094D\u0926\u0964",
+    startedGoal_one: "\u0938\u094D\u092A\u094D\u0930\u093F\u0902\u091F \u0936\u0941\u0930\u0942 \u0939\u0941\u0906\u0964 \u0932\u0915\u094D\u0937\u094D\u092F: {{count}} \u0936\u092C\u094D\u0926",
+    startedGoal_other: "\u0938\u094D\u092A\u094D\u0930\u093F\u0902\u091F \u0936\u0941\u0930\u0942 \u0939\u0941\u0906\u0964 \u0932\u0915\u094D\u0937\u094D\u092F: {{count}} \u0936\u092C\u094D\u0926",
+    goalReached_one: "\u0936\u092C\u094D\u0926 \u0932\u0915\u094D\u0937\u094D\u092F \u092A\u0942\u0930\u093E \u0939\u0941\u0906: {{count}} \u0936\u092C\u094D\u0926\u0964",
+    goalReached_other: "\u0936\u092C\u094D\u0926 \u0932\u0915\u094D\u0937\u094D\u092F \u092A\u0942\u0930\u093E \u0939\u0941\u0906: {{count}} \u0936\u092C\u094D\u0926\u0964",
     wordsOfGoal: "{{n}} / {{goal}} \u0936\u092C\u094D\u0926",
     finished: "\u0938\u092E\u093E\u092A\u094D\u0924",
-    finishedStats: "+{{n}} \u0936\u092C\u094D\u0926 \xB7 {{minutes}} \u092E\u093F\u0928\u091F",
+    finishedStats_one: "+{{count}} \u0936\u092C\u094D\u0926 \xB7 {{minutes}} \u092E\u093F\u0928\u091F",
+    finishedStats_other: "+{{count}} \u0936\u092C\u094D\u0926 \xB7 {{minutes}} \u092E\u093F\u0928\u091F",
     viewSummary: "\u0938\u093E\u0930\u093E\u0902\u0936 \u0926\u0947\u0916\u0947\u0902",
     close: "\u092C\u0902\u0926 \u0915\u0930\u0947\u0902"
   },
@@ -6116,9 +6137,11 @@ var es_default = {
       sprint: "Sprint",
       sprintReady: "Listo \xB7 {{minutes}} min",
       sprintRunning: "Sprint en curso",
-      quickStart: "Inicio r\xE1pido: {{minutes}} minutos",
+      quickStart_one: "Inicio r\xE1pido: {{count}} minuto",
+      quickStart_other: "Inicio r\xE1pido: {{count}} minutos",
       moreActions: "M\xE1s acciones",
-      sprintReadyGoal: "Listo \xB7 {{words}} palabras"
+      sprintReadyGoal_one: "Listo \xB7 {{count}} palabra",
+      sprintReadyGoal_other: "Listo \xB7 {{count}} palabras"
     },
     toggleCounts: "Mostrar n\xFAmero de documentos",
     fsEmpty: "Esta carpeta de proyecto a\xFAn no tiene documentos. Los archivos que se a\xF1adan aparecer\xE1n aqu\xED autom\xE1ticamente.",
@@ -6252,19 +6275,24 @@ var es_default = {
   },
   sprint: {
     alreadyRunning: "Ya hay un sprint en curso. Det\xE9ngalo antes de iniciar uno nuevo.",
-    started: "Sprint iniciado: {{minutes}} minutos",
+    started_one: "Sprint iniciado: {{count}} minuto",
+    started_other: "Sprint iniciado: {{count}} minutos",
     complete: "\xA1Sprint completado! Excelente trabajo.",
-    words: "+{{n}} palabras",
+    words_one: "+{{count}} palabra",
+    words_other: "+{{count}} palabras",
     header: "Sprint de escritura",
     pauseTitle: "Pausar sprint",
     stopTitle: "Detener sprint",
     startTitle: "Iniciar sprint",
     resumeTitle: "Reanudar sprint",
-    startedGoal: "Sprint iniciado. Meta: {{words}} palabras",
-    goalReached: "Meta de palabras alcanzada: {{words}} palabras.",
+    startedGoal_one: "Sprint iniciado. Meta: {{count}} palabra",
+    startedGoal_other: "Sprint iniciado. Meta: {{count}} palabras",
+    goalReached_one: "Meta de palabras alcanzada: {{count}} palabra.",
+    goalReached_other: "Meta de palabras alcanzada: {{count}} palabras.",
     wordsOfGoal: "{{n}} / {{goal}} palabras",
     finished: "Terminado",
-    finishedStats: "+{{n}} palabras \xB7 {{minutes}} min",
+    finishedStats_one: "+{{count}} palabra \xB7 {{minutes}} min",
+    finishedStats_other: "+{{count}} palabras \xB7 {{minutes}} min",
     viewSummary: "Ver resumen",
     close: "Cerrar"
   },
@@ -7058,9 +7086,19 @@ var ar_default = {
       sprint: "\u0633\u0628\u0627\u0642",
       sprintReady: "\u062C\u0627\u0647\u0632 \xB7 {{minutes}} \u062F",
       sprintRunning: "\u0633\u0628\u0627\u0642 \u062C\u0627\u0631\u064D",
-      quickStart: "\u0628\u062F\u0621 \u0633\u0631\u064A\u0639: {{minutes}} \u062F\u0642\u064A\u0642\u0629",
+      quickStart_zero: "\u0628\u062F\u0621 \u0633\u0631\u064A\u0639: {{count}} \u062F\u0642\u064A\u0642\u0629",
+      quickStart_one: "\u0628\u062F\u0621 \u0633\u0631\u064A\u0639: {{count}} \u062F\u0642\u064A\u0642\u0629",
+      quickStart_two: "\u0628\u062F\u0621 \u0633\u0631\u064A\u0639: {{count}} \u062F\u0642\u064A\u0642\u062A\u0627\u0646",
+      quickStart_few: "\u0628\u062F\u0621 \u0633\u0631\u064A\u0639: {{count}} \u062F\u0642\u0627\u0626\u0642",
+      quickStart_many: "\u0628\u062F\u0621 \u0633\u0631\u064A\u0639: {{count}} \u062F\u0642\u064A\u0642\u0629",
+      quickStart_other: "\u0628\u062F\u0621 \u0633\u0631\u064A\u0639: {{count}} \u062F\u0642\u064A\u0642\u0629",
       moreActions: "\u0645\u0632\u064A\u062F \u0645\u0646 \u0627\u0644\u0625\u062C\u0631\u0627\u0621\u0627\u062A",
-      sprintReadyGoal: "\u062C\u0627\u0647\u0632 \xB7 {{words}} \u0643\u0644\u0645\u0629"
+      sprintReadyGoal_zero: "\u062C\u0627\u0647\u0632 \xB7 {{count}} \u0643\u0644\u0645\u0629",
+      sprintReadyGoal_one: "\u062C\u0627\u0647\u0632 \xB7 {{count}} \u0643\u0644\u0645\u0629",
+      sprintReadyGoal_two: "\u062C\u0627\u0647\u0632 \xB7 {{count}} \u0643\u0644\u0645\u062A\u0627\u0646",
+      sprintReadyGoal_few: "\u062C\u0627\u0647\u0632 \xB7 {{count}} \u0643\u0644\u0645\u0627\u062A",
+      sprintReadyGoal_many: "\u062C\u0627\u0647\u0632 \xB7 {{count}} \u0643\u0644\u0645\u0629",
+      sprintReadyGoal_other: "\u062C\u0627\u0647\u0632 \xB7 {{count}} \u0643\u0644\u0645\u0629"
     },
     toggleCounts: "\u0625\u0638\u0647\u0627\u0631 \u0639\u062F\u062F \u0627\u0644\u0645\u0633\u062A\u0646\u062F\u0627\u062A",
     fsEmpty: "\u0644\u0627 \u064A\u062D\u062A\u0648\u064A \u0645\u062C\u0644\u062F \u0627\u0644\u0645\u0634\u0631\u0648\u0639 \u0647\u0630\u0627 \u0639\u0644\u0649 \u0645\u0633\u062A\u0646\u062F\u0627\u062A \u0628\u0639\u062F. \u0627\u0644\u0645\u0644\u0641\u0627\u062A \u0627\u0644\u0645\u0636\u0627\u0641\u0629 \u0625\u0644\u064A\u0647 \u062A\u0638\u0647\u0631 \u0647\u0646\u0627 \u062A\u0644\u0642\u0627\u0626\u064A\u064B\u0627.",
@@ -7214,19 +7252,44 @@ var ar_default = {
   },
   sprint: {
     alreadyRunning: "\u0647\u0646\u0627\u0643 \u0633\u0628\u0627\u0642 \u0642\u064A\u062F \u0627\u0644\u062A\u0634\u063A\u064A\u0644 \u0628\u0627\u0644\u0641\u0639\u0644. \u0623\u0648\u0642\u0641\u0647 \u0642\u0628\u0644 \u0628\u062F\u0621 \u0633\u0628\u0627\u0642 \u062C\u062F\u064A\u062F.",
-    started: "\u0628\u062F\u0623 \u0627\u0644\u0633\u0628\u0627\u0642: {{minutes}} \u062F\u0642\u0627\u0626\u0642",
+    started_zero: "\u0628\u062F\u0623 \u0627\u0644\u0633\u0628\u0627\u0642: {{count}} \u062F\u0642\u064A\u0642\u0629",
+    started_one: "\u0628\u062F\u0623 \u0627\u0644\u0633\u0628\u0627\u0642: {{count}} \u062F\u0642\u064A\u0642\u0629",
+    started_two: "\u0628\u062F\u0623 \u0627\u0644\u0633\u0628\u0627\u0642: {{count}} \u062F\u0642\u064A\u0642\u062A\u0627\u0646",
+    started_few: "\u0628\u062F\u0623 \u0627\u0644\u0633\u0628\u0627\u0642: {{count}} \u062F\u0642\u0627\u0626\u0642",
+    started_many: "\u0628\u062F\u0623 \u0627\u0644\u0633\u0628\u0627\u0642: {{count}} \u062F\u0642\u064A\u0642\u0629",
+    started_other: "\u0628\u062F\u0623 \u0627\u0644\u0633\u0628\u0627\u0642: {{count}} \u062F\u0642\u064A\u0642\u0629",
     complete: "\u0627\u0643\u062A\u0645\u0644 \u0627\u0644\u0633\u0628\u0627\u0642! \u0639\u0645\u0644 \u0631\u0627\u0626\u0639.",
-    words: "+{{n}} \u0643\u0644\u0645\u0629",
+    words_zero: "+{{count}} \u0643\u0644\u0645\u0629",
+    words_one: "+{{count}} \u0643\u0644\u0645\u0629",
+    words_two: "+{{count}} \u0643\u0644\u0645\u062A\u0627\u0646",
+    words_few: "+{{count}} \u0643\u0644\u0645\u0627\u062A",
+    words_many: "+{{count}} \u0643\u0644\u0645\u0629",
+    words_other: "+{{count}} \u0643\u0644\u0645\u0629",
     header: "\u0633\u0628\u0627\u0642 \u0627\u0644\u0643\u062A\u0627\u0628\u0629",
     pauseTitle: "\u0625\u064A\u0642\u0627\u0641 \u0627\u0644\u0633\u0628\u0627\u0642 \u0645\u0624\u0642\u062A\u064B\u0627",
     stopTitle: "\u0625\u064A\u0642\u0627\u0641 \u0627\u0644\u0633\u0628\u0627\u0642",
     startTitle: "\u0628\u062F\u0621 \u0627\u0644\u0633\u0628\u0627\u0642",
     resumeTitle: "\u0627\u0633\u062A\u0626\u0646\u0627\u0641 \u0627\u0644\u0633\u0628\u0627\u0642",
-    startedGoal: "\u0628\u062F\u0623 \u0627\u0644\u0633\u0628\u0627\u0642. \u0627\u0644\u0647\u062F\u0641: {{words}} \u0643\u0644\u0645\u0629",
-    goalReached: "\u062A\u0645 \u0628\u0644\u0648\u063A \u0647\u062F\u0641 \u0627\u0644\u0643\u0644\u0645\u0627\u062A: {{words}} \u0643\u0644\u0645\u0629.",
+    startedGoal_zero: "\u0628\u062F\u0623 \u0627\u0644\u0633\u0628\u0627\u0642. \u0627\u0644\u0647\u062F\u0641: {{count}} \u0643\u0644\u0645\u0629",
+    startedGoal_one: "\u0628\u062F\u0623 \u0627\u0644\u0633\u0628\u0627\u0642. \u0627\u0644\u0647\u062F\u0641: {{count}} \u0643\u0644\u0645\u0629",
+    startedGoal_two: "\u0628\u062F\u0623 \u0627\u0644\u0633\u0628\u0627\u0642. \u0627\u0644\u0647\u062F\u0641: {{count}} \u0643\u0644\u0645\u062A\u0627\u0646",
+    startedGoal_few: "\u0628\u062F\u0623 \u0627\u0644\u0633\u0628\u0627\u0642. \u0627\u0644\u0647\u062F\u0641: {{count}} \u0643\u0644\u0645\u0627\u062A",
+    startedGoal_many: "\u0628\u062F\u0623 \u0627\u0644\u0633\u0628\u0627\u0642. \u0627\u0644\u0647\u062F\u0641: {{count}} \u0643\u0644\u0645\u0629",
+    startedGoal_other: "\u0628\u062F\u0623 \u0627\u0644\u0633\u0628\u0627\u0642. \u0627\u0644\u0647\u062F\u0641: {{count}} \u0643\u0644\u0645\u0629",
+    goalReached_zero: "\u062A\u0645 \u0628\u0644\u0648\u063A \u0647\u062F\u0641 \u0627\u0644\u0643\u0644\u0645\u0627\u062A: {{count}} \u0643\u0644\u0645\u0629.",
+    goalReached_one: "\u062A\u0645 \u0628\u0644\u0648\u063A \u0647\u062F\u0641 \u0627\u0644\u0643\u0644\u0645\u0627\u062A: {{count}} \u0643\u0644\u0645\u0629.",
+    goalReached_two: "\u062A\u0645 \u0628\u0644\u0648\u063A \u0647\u062F\u0641 \u0627\u0644\u0643\u0644\u0645\u0627\u062A: {{count}} \u0643\u0644\u0645\u062A\u0627\u0646.",
+    goalReached_few: "\u062A\u0645 \u0628\u0644\u0648\u063A \u0647\u062F\u0641 \u0627\u0644\u0643\u0644\u0645\u0627\u062A: {{count}} \u0643\u0644\u0645\u0627\u062A.",
+    goalReached_many: "\u062A\u0645 \u0628\u0644\u0648\u063A \u0647\u062F\u0641 \u0627\u0644\u0643\u0644\u0645\u0627\u062A: {{count}} \u0643\u0644\u0645\u0629.",
+    goalReached_other: "\u062A\u0645 \u0628\u0644\u0648\u063A \u0647\u062F\u0641 \u0627\u0644\u0643\u0644\u0645\u0627\u062A: {{count}} \u0643\u0644\u0645\u0629.",
     wordsOfGoal: "{{n}} / {{goal}} \u0643\u0644\u0645\u0629",
     finished: "\u0627\u0646\u062A\u0647\u0649",
-    finishedStats: "+{{n}} \u0643\u0644\u0645\u0629 \xB7 {{minutes}} \u062F",
+    finishedStats_zero: "+{{count}} \u0643\u0644\u0645\u0629 \xB7 {{minutes}} \u062F",
+    finishedStats_one: "+{{count}} \u0643\u0644\u0645\u0629 \xB7 {{minutes}} \u062F",
+    finishedStats_two: "+{{count}} \u0643\u0644\u0645\u062A\u0627\u0646 \xB7 {{minutes}} \u062F",
+    finishedStats_few: "+{{count}} \u0643\u0644\u0645\u0627\u062A \xB7 {{minutes}} \u062F",
+    finishedStats_many: "+{{count}} \u0643\u0644\u0645\u0629 \xB7 {{minutes}} \u062F",
+    finishedStats_other: "+{{count}} \u0643\u0644\u0645\u0629 \xB7 {{minutes}} \u062F",
     viewSummary: "\u0639\u0631\u0636 \u0627\u0644\u0645\u0644\u062E\u0635",
     close: "\u0625\u063A\u0644\u0627\u0642"
   },
@@ -8080,9 +8143,11 @@ var fr_default = {
       sprint: "Sprint",
       sprintReady: "Pr\xEAt \xB7 {{minutes}} min",
       sprintRunning: "Sprint en cours",
-      quickStart: "D\xE9marrage rapide : {{minutes}} minutes",
+      quickStart_one: "D\xE9marrage rapide : {{count}} minute",
+      quickStart_other: "D\xE9marrage rapide : {{count}} minutes",
       moreActions: "Plus d'actions",
-      sprintReadyGoal: "Pr\xEAt \xB7 {{words}} mots"
+      sprintReadyGoal_one: "Pr\xEAt \xB7 {{count}} mot",
+      sprintReadyGoal_other: "Pr\xEAt \xB7 {{count}} mots"
     },
     toggleCounts: "Afficher le nombre de documents",
     fsEmpty: "Ce dossier de projet ne contient encore aucun document. Les fichiers qui y sont ajout\xE9s apparaissent ici automatiquement.",
@@ -8216,19 +8281,24 @@ var fr_default = {
   },
   sprint: {
     alreadyRunning: "Un sprint est d\xE9j\xE0 en cours. Arr\xEAtez-le avant d'en d\xE9marrer un nouveau.",
-    started: "Sprint d\xE9marr\xE9 : {{minutes}} minutes",
+    started_one: "Sprint d\xE9marr\xE9 : {{count}} minute",
+    started_other: "Sprint d\xE9marr\xE9 : {{count}} minutes",
     complete: "Sprint termin\xE9 ! Excellent travail.",
-    words: "+{{n}} mots",
+    words_one: "+{{count}} mot",
+    words_other: "+{{count}} mots",
     header: "Sprint d'\xE9criture",
     pauseTitle: "Mettre le sprint en pause",
     stopTitle: "Arr\xEAter le sprint",
     startTitle: "D\xE9marrer le sprint",
     resumeTitle: "Reprendre le sprint",
-    startedGoal: "Sprint d\xE9marr\xE9. Objectif : {{words}} mots",
-    goalReached: "Objectif de mots atteint : {{words}} mots.",
+    startedGoal_one: "Sprint d\xE9marr\xE9. Objectif : {{count}} mot",
+    startedGoal_other: "Sprint d\xE9marr\xE9. Objectif : {{count}} mots",
+    goalReached_one: "Objectif de mots atteint : {{count}} mot.",
+    goalReached_other: "Objectif de mots atteint : {{count}} mots.",
     wordsOfGoal: "{{n}} / {{goal}} mots",
     finished: "Termin\xE9",
-    finishedStats: "+{{n}} mots \xB7 {{minutes}} min",
+    finishedStats_one: "+{{count}} mot \xB7 {{minutes}} min",
+    finishedStats_other: "+{{count}} mots \xB7 {{minutes}} min",
     viewSummary: "Voir le r\xE9sum\xE9",
     close: "Fermer"
   },
@@ -9022,9 +9092,11 @@ var bn_default = {
       sprint: "\u09B8\u09CD\u09AA\u09CD\u09B0\u09BF\u09A8\u09CD\u099F",
       sprintReady: "\u09AA\u09CD\u09B0\u09B8\u09CD\u09A4\u09C1\u09A4 \xB7 {{minutes}} \u09AE\u09BF",
       sprintRunning: "\u09B8\u09CD\u09AA\u09CD\u09B0\u09BF\u09A8\u09CD\u099F \u099A\u09B2\u099B\u09C7",
-      quickStart: "\u09A6\u09CD\u09B0\u09C1\u09A4 \u09B6\u09C1\u09B0\u09C1: {{minutes}} \u09AE\u09BF\u09A8\u09BF\u099F",
+      quickStart_one: "\u09A6\u09CD\u09B0\u09C1\u09A4 \u09B6\u09C1\u09B0\u09C1: {{count}} \u09AE\u09BF\u09A8\u09BF\u099F",
+      quickStart_other: "\u09A6\u09CD\u09B0\u09C1\u09A4 \u09B6\u09C1\u09B0\u09C1: {{count}} \u09AE\u09BF\u09A8\u09BF\u099F",
       moreActions: "\u0986\u09B0\u0993 \u0995\u09CD\u09B0\u09BF\u09AF\u09BC\u09BE",
-      sprintReadyGoal: "\u09AA\u09CD\u09B0\u09B8\u09CD\u09A4\u09C1\u09A4 \xB7 {{words}} \u09B6\u09AC\u09CD\u09A6"
+      sprintReadyGoal_one: "\u09AA\u09CD\u09B0\u09B8\u09CD\u09A4\u09C1\u09A4 \xB7 {{count}} \u09B6\u09AC\u09CD\u09A6",
+      sprintReadyGoal_other: "\u09AA\u09CD\u09B0\u09B8\u09CD\u09A4\u09C1\u09A4 \xB7 {{count}} \u09B6\u09AC\u09CD\u09A6"
     },
     toggleCounts: "\u09A8\u09A5\u09BF\u09B0 \u09B8\u0982\u0996\u09CD\u09AF\u09BE \u09A6\u09C7\u0996\u09BE\u09A8",
     fsEmpty: "\u098F\u0987 \u09AA\u09CD\u09B0\u09CB\u099C\u09C7\u0995\u09CD\u099F \u09AB\u09CB\u09B2\u09CD\u09A1\u09BE\u09B0\u09C7 \u098F\u0996\u09A8\u0993 \u0995\u09CB\u09A8\u09CB \u09A8\u09A5\u09BF \u09A8\u09C7\u0987\u0964 \u098F\u09A4\u09C7 \u09AF\u09CB\u0997 \u0995\u09B0\u09BE \u09AB\u09BE\u0987\u09B2 \u098F\u0996\u09BE\u09A8\u09C7 \u09B8\u09CD\u09AC\u09AF\u09BC\u0982\u0995\u09CD\u09B0\u09BF\u09AF\u09BC\u09AD\u09BE\u09AC\u09C7 \u09A6\u09C7\u0996\u09BE \u09AF\u09BE\u09AC\u09C7\u0964",
@@ -9158,19 +9230,24 @@ var bn_default = {
   },
   sprint: {
     alreadyRunning: "\u098F\u0995\u099F\u09BF \u09B8\u09CD\u09AA\u09CD\u09B0\u09BF\u09A8\u09CD\u099F \u0987\u09A4\u09BF\u09AE\u09A7\u09CD\u09AF\u09C7 \u099A\u09B2\u099B\u09C7\u0964 \u09A8\u09A4\u09C1\u09A8 \u09B6\u09C1\u09B0\u09C1 \u0995\u09B0\u09BE\u09B0 \u0986\u0997\u09C7 \u09B8\u09C7\u099F\u09BF \u09AC\u09A8\u09CD\u09A7 \u0995\u09B0\u09C1\u09A8\u0964",
-    started: "\u09B2\u09C7\u0996\u09BE\u09B0 \u09B8\u09CD\u09AA\u09CD\u09B0\u09BF\u09A8\u09CD\u099F \u09B6\u09C1\u09B0\u09C1 \u09B9\u09AF\u09BC\u09C7\u099B\u09C7: {{minutes}} \u09AE\u09BF\u09A8\u09BF\u099F",
+    started_one: "\u09B2\u09C7\u0996\u09BE\u09B0 \u09B8\u09CD\u09AA\u09CD\u09B0\u09BF\u09A8\u09CD\u099F \u09B6\u09C1\u09B0\u09C1 \u09B9\u09AF\u09BC\u09C7\u099B\u09C7: {{count}} \u09AE\u09BF\u09A8\u09BF\u099F",
+    started_other: "\u09B2\u09C7\u0996\u09BE\u09B0 \u09B8\u09CD\u09AA\u09CD\u09B0\u09BF\u09A8\u09CD\u099F \u09B6\u09C1\u09B0\u09C1 \u09B9\u09AF\u09BC\u09C7\u099B\u09C7: {{count}} \u09AE\u09BF\u09A8\u09BF\u099F",
     complete: "\u09B8\u09CD\u09AA\u09CD\u09B0\u09BF\u09A8\u09CD\u099F \u09B8\u09AE\u09CD\u09AA\u09A8\u09CD\u09A8! \u09A6\u09BE\u09B0\u09C1\u09A3 \u0995\u09BE\u099C\u0964",
-    words: "+{{n}} \u09B6\u09AC\u09CD\u09A6",
+    words_one: "+{{count}} \u09B6\u09AC\u09CD\u09A6",
+    words_other: "+{{count}} \u09B6\u09AC\u09CD\u09A6",
     header: "\u09B2\u09C7\u0996\u09BE\u09B0 \u09B8\u09CD\u09AA\u09CD\u09B0\u09BF\u09A8\u09CD\u099F",
     pauseTitle: "\u09B8\u09CD\u09AA\u09CD\u09B0\u09BF\u09A8\u09CD\u099F \u09AC\u09BF\u09B0\u09A4\u09BF \u09A6\u09BF\u09A8",
     stopTitle: "\u09B8\u09CD\u09AA\u09CD\u09B0\u09BF\u09A8\u09CD\u099F \u09A5\u09BE\u09AE\u09BE\u09A8",
     startTitle: "\u09B8\u09CD\u09AA\u09CD\u09B0\u09BF\u09A8\u09CD\u099F \u09B6\u09C1\u09B0\u09C1 \u0995\u09B0\u09C1\u09A8",
     resumeTitle: "\u09B8\u09CD\u09AA\u09CD\u09B0\u09BF\u09A8\u09CD\u099F \u09AA\u09C1\u09A8\u09B0\u09BE\u09AF\u09BC \u09B6\u09C1\u09B0\u09C1 \u0995\u09B0\u09C1\u09A8",
-    startedGoal: "\u09B8\u09CD\u09AA\u09CD\u09B0\u09BF\u09A8\u09CD\u099F \u09B6\u09C1\u09B0\u09C1 \u09B9\u09AF\u09BC\u09C7\u099B\u09C7\u0964 \u09B2\u0995\u09CD\u09B7\u09CD\u09AF: {{words}} \u09B6\u09AC\u09CD\u09A6",
-    goalReached: "\u09B6\u09AC\u09CD\u09A6\u09C7\u09B0 \u09B2\u0995\u09CD\u09B7\u09CD\u09AF \u09AA\u09C2\u09B0\u09A3 \u09B9\u09AF\u09BC\u09C7\u099B\u09C7: {{words}} \u09B6\u09AC\u09CD\u09A6\u0964",
+    startedGoal_one: "\u09B8\u09CD\u09AA\u09CD\u09B0\u09BF\u09A8\u09CD\u099F \u09B6\u09C1\u09B0\u09C1 \u09B9\u09AF\u09BC\u09C7\u099B\u09C7\u0964 \u09B2\u0995\u09CD\u09B7\u09CD\u09AF: {{count}} \u09B6\u09AC\u09CD\u09A6",
+    startedGoal_other: "\u09B8\u09CD\u09AA\u09CD\u09B0\u09BF\u09A8\u09CD\u099F \u09B6\u09C1\u09B0\u09C1 \u09B9\u09AF\u09BC\u09C7\u099B\u09C7\u0964 \u09B2\u0995\u09CD\u09B7\u09CD\u09AF: {{count}} \u09B6\u09AC\u09CD\u09A6",
+    goalReached_one: "\u09B6\u09AC\u09CD\u09A6\u09C7\u09B0 \u09B2\u0995\u09CD\u09B7\u09CD\u09AF \u09AA\u09C2\u09B0\u09A3 \u09B9\u09AF\u09BC\u09C7\u099B\u09C7: {{count}} \u09B6\u09AC\u09CD\u09A6\u0964",
+    goalReached_other: "\u09B6\u09AC\u09CD\u09A6\u09C7\u09B0 \u09B2\u0995\u09CD\u09B7\u09CD\u09AF \u09AA\u09C2\u09B0\u09A3 \u09B9\u09AF\u09BC\u09C7\u099B\u09C7: {{count}} \u09B6\u09AC\u09CD\u09A6\u0964",
     wordsOfGoal: "{{n}} / {{goal}} \u09B6\u09AC\u09CD\u09A6",
     finished: "\u09B8\u09AE\u09CD\u09AA\u09A8\u09CD\u09A8",
-    finishedStats: "+{{n}} \u09B6\u09AC\u09CD\u09A6 \xB7 {{minutes}} \u09AE\u09BF\u09A8\u09BF\u099F",
+    finishedStats_one: "+{{count}} \u09B6\u09AC\u09CD\u09A6 \xB7 {{minutes}} \u09AE\u09BF\u09A8\u09BF\u099F",
+    finishedStats_other: "+{{count}} \u09B6\u09AC\u09CD\u09A6 \xB7 {{minutes}} \u09AE\u09BF\u09A8\u09BF\u099F",
     viewSummary: "\u09B8\u09BE\u09B0\u09BE\u0982\u09B6 \u09A6\u09C7\u0996\u09C1\u09A8",
     close: "\u09AC\u09A8\u09CD\u09A7 \u0995\u09B0\u09C1\u09A8"
   },
@@ -9964,9 +10041,11 @@ var pt_BR_default = {
       sprint: "Sprint",
       sprintReady: "Pronto \xB7 {{minutes}} min",
       sprintRunning: "Sprint em andamento",
-      quickStart: "In\xEDcio r\xE1pido: {{minutes}} minutos",
+      quickStart_one: "In\xEDcio r\xE1pido: {{count}} minuto",
+      quickStart_other: "In\xEDcio r\xE1pido: {{count}} minutos",
       moreActions: "Mais a\xE7\xF5es",
-      sprintReadyGoal: "Pronto \xB7 {{words}} palavras"
+      sprintReadyGoal_one: "Pronto \xB7 {{count}} palavra",
+      sprintReadyGoal_other: "Pronto \xB7 {{count}} palavras"
     },
     toggleCounts: "Mostrar contagem de documentos",
     fsEmpty: "Esta pasta de projeto ainda n\xE3o tem documentos. Arquivos adicionados a ela aparecem aqui automaticamente.",
@@ -10100,19 +10179,24 @@ var pt_BR_default = {
   },
   sprint: {
     alreadyRunning: "J\xE1 h\xE1 um sprint em andamento. Pare-o antes de iniciar um novo.",
-    started: "Sprint iniciado: {{minutes}} minutos",
+    started_one: "Sprint iniciado: {{count}} minuto",
+    started_other: "Sprint iniciado: {{count}} minutos",
     complete: "Sprint conclu\xEDdo! \xD3timo trabalho.",
-    words: "+{{n}} palavras",
+    words_one: "+{{count}} palavra",
+    words_other: "+{{count}} palavras",
     header: "Sprint de escrita",
     pauseTitle: "Pausar sprint",
     stopTitle: "Parar sprint",
     startTitle: "Iniciar sprint",
     resumeTitle: "Retomar sprint",
-    startedGoal: "Sprint iniciado. Meta: {{words}} palavras",
-    goalReached: "Meta de palavras atingida: {{words}} palavras.",
+    startedGoal_one: "Sprint iniciado. Meta: {{count}} palavra",
+    startedGoal_other: "Sprint iniciado. Meta: {{count}} palavras",
+    goalReached_one: "Meta de palavras atingida: {{count}} palavra.",
+    goalReached_other: "Meta de palavras atingida: {{count}} palavras.",
     wordsOfGoal: "{{n}} / {{goal}} palavras",
     finished: "Conclu\xEDdo",
-    finishedStats: "+{{n}} palavras \xB7 {{minutes}} min",
+    finishedStats_one: "+{{count}} palavra \xB7 {{minutes}} min",
+    finishedStats_other: "+{{count}} palavras \xB7 {{minutes}} min",
     viewSummary: "Ver resumo",
     close: "Fechar"
   },
@@ -10906,9 +10990,15 @@ var ru_default = {
       sprint: "\u0421\u043F\u0440\u0438\u043D\u0442",
       sprintReady: "\u0413\u043E\u0442\u043E\u0432 \xB7 {{minutes}} \u043C\u0438\u043D",
       sprintRunning: "\u0418\u0434\u0451\u0442 \u0441\u043F\u0440\u0438\u043D\u0442",
-      quickStart: "\u0411\u044B\u0441\u0442\u0440\u044B\u0439 \u0441\u0442\u0430\u0440\u0442: {{minutes}} \u043C\u0438\u043D\u0443\u0442",
+      quickStart_one: "\u0411\u044B\u0441\u0442\u0440\u044B\u0439 \u0441\u0442\u0430\u0440\u0442: {{count}} \u043C\u0438\u043D\u0443\u0442\u0430",
+      quickStart_few: "\u0411\u044B\u0441\u0442\u0440\u044B\u0439 \u0441\u0442\u0430\u0440\u0442: {{count}} \u043C\u0438\u043D\u0443\u0442\u044B",
+      quickStart_many: "\u0411\u044B\u0441\u0442\u0440\u044B\u0439 \u0441\u0442\u0430\u0440\u0442: {{count}} \u043C\u0438\u043D\u0443\u0442",
+      quickStart_other: "\u0411\u044B\u0441\u0442\u0440\u044B\u0439 \u0441\u0442\u0430\u0440\u0442: {{count}} \u043C\u0438\u043D\u0443\u0442\u044B",
       moreActions: "\u0414\u0440\u0443\u0433\u0438\u0435 \u0434\u0435\u0439\u0441\u0442\u0432\u0438\u044F",
-      sprintReadyGoal: "\u0413\u043E\u0442\u043E\u0432 \xB7 {{words}} \u0441\u043B\u043E\u0432"
+      sprintReadyGoal_one: "\u0413\u043E\u0442\u043E\u0432 \xB7 {{count}} \u0441\u043B\u043E\u0432\u043E",
+      sprintReadyGoal_few: "\u0413\u043E\u0442\u043E\u0432 \xB7 {{count}} \u0441\u043B\u043E\u0432\u0430",
+      sprintReadyGoal_many: "\u0413\u043E\u0442\u043E\u0432 \xB7 {{count}} \u0441\u043B\u043E\u0432",
+      sprintReadyGoal_other: "\u0413\u043E\u0442\u043E\u0432 \xB7 {{count}} \u0441\u043B\u043E\u0432\u0430"
     },
     toggleCounts: "\u041F\u043E\u043A\u0430\u0437\u044B\u0432\u0430\u0442\u044C \u043A\u043E\u043B\u0438\u0447\u0435\u0441\u0442\u0432\u043E \u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u043E\u0432",
     fsEmpty: "\u0412 \u044D\u0442\u043E\u0439 \u043F\u0430\u043F\u043A\u0435 \u043F\u0440\u043E\u0435\u043A\u0442\u0430 \u043F\u043E\u043A\u0430 \u043D\u0435\u0442 \u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u043E\u0432. \u0414\u043E\u0431\u0430\u0432\u043B\u0435\u043D\u043D\u044B\u0435 \u0432 \u043D\u0435\u0451 \u0444\u0430\u0439\u043B\u044B \u043F\u043E\u044F\u0432\u043B\u044F\u044E\u0442\u0441\u044F \u0437\u0434\u0435\u0441\u044C \u0430\u0432\u0442\u043E\u043C\u0430\u0442\u0438\u0447\u0435\u0441\u043A\u0438.",
@@ -11052,19 +11142,34 @@ var ru_default = {
   },
   sprint: {
     alreadyRunning: "\u0421\u043F\u0440\u0438\u043D\u0442 \u0443\u0436\u0435 \u0438\u0434\u0451\u0442. \u041E\u0441\u0442\u0430\u043D\u043E\u0432\u0438\u0442\u0435 \u0435\u0433\u043E, \u043F\u0440\u0435\u0436\u0434\u0435 \u0447\u0435\u043C \u043D\u0430\u0447\u0438\u043D\u0430\u0442\u044C \u043D\u043E\u0432\u044B\u0439.",
-    started: "\u0421\u043F\u0440\u0438\u043D\u0442 \u043D\u0430\u0447\u0430\u0442: {{minutes}} \u043C\u0438\u043D\u0443\u0442",
+    started_one: "\u0421\u043F\u0440\u0438\u043D\u0442 \u043D\u0430\u0447\u0430\u0442: {{count}} \u043C\u0438\u043D\u0443\u0442\u0430",
+    started_few: "\u0421\u043F\u0440\u0438\u043D\u0442 \u043D\u0430\u0447\u0430\u0442: {{count}} \u043C\u0438\u043D\u0443\u0442\u044B",
+    started_many: "\u0421\u043F\u0440\u0438\u043D\u0442 \u043D\u0430\u0447\u0430\u0442: {{count}} \u043C\u0438\u043D\u0443\u0442",
+    started_other: "\u0421\u043F\u0440\u0438\u043D\u0442 \u043D\u0430\u0447\u0430\u0442: {{count}} \u043C\u0438\u043D\u0443\u0442\u044B",
     complete: "\u0421\u043F\u0440\u0438\u043D\u0442 \u0437\u0430\u0432\u0435\u0440\u0448\u0451\u043D! \u041E\u0442\u043B\u0438\u0447\u043D\u0430\u044F \u0440\u0430\u0431\u043E\u0442\u0430.",
-    words: "+{{n}} \u0441\u043B\u043E\u0432",
+    words_one: "+{{count}} \u0441\u043B\u043E\u0432\u043E",
+    words_few: "+{{count}} \u0441\u043B\u043E\u0432\u0430",
+    words_many: "+{{count}} \u0441\u043B\u043E\u0432",
+    words_other: "+{{count}} \u0441\u043B\u043E\u0432\u0430",
     header: "\u0421\u043F\u0440\u0438\u043D\u0442 \u043D\u0430\u043F\u0438\u0441\u0430\u043D\u0438\u044F",
     pauseTitle: "\u041F\u0440\u0438\u043E\u0441\u0442\u0430\u043D\u043E\u0432\u0438\u0442\u044C \u0441\u043F\u0440\u0438\u043D\u0442",
     stopTitle: "\u041E\u0441\u0442\u0430\u043D\u043E\u0432\u0438\u0442\u044C \u0441\u043F\u0440\u0438\u043D\u0442",
     startTitle: "\u041D\u0430\u0447\u0430\u0442\u044C \u0441\u043F\u0440\u0438\u043D\u0442",
     resumeTitle: "\u0412\u043E\u0437\u043E\u0431\u043D\u043E\u0432\u0438\u0442\u044C \u0441\u043F\u0440\u0438\u043D\u0442",
-    startedGoal: "\u0421\u043F\u0440\u0438\u043D\u0442 \u043D\u0430\u0447\u0430\u0442. \u0426\u0435\u043B\u044C: {{words}} \u0441\u043B\u043E\u0432",
-    goalReached: "\u0426\u0435\u043B\u044C \u043F\u043E \u0441\u043B\u043E\u0432\u0430\u043C \u0434\u043E\u0441\u0442\u0438\u0433\u043D\u0443\u0442\u0430: {{words}} \u0441\u043B\u043E\u0432.",
+    startedGoal_one: "\u0421\u043F\u0440\u0438\u043D\u0442 \u043D\u0430\u0447\u0430\u0442. \u0426\u0435\u043B\u044C: {{count}} \u0441\u043B\u043E\u0432\u043E",
+    startedGoal_few: "\u0421\u043F\u0440\u0438\u043D\u0442 \u043D\u0430\u0447\u0430\u0442. \u0426\u0435\u043B\u044C: {{count}} \u0441\u043B\u043E\u0432\u0430",
+    startedGoal_many: "\u0421\u043F\u0440\u0438\u043D\u0442 \u043D\u0430\u0447\u0430\u0442. \u0426\u0435\u043B\u044C: {{count}} \u0441\u043B\u043E\u0432",
+    startedGoal_other: "\u0421\u043F\u0440\u0438\u043D\u0442 \u043D\u0430\u0447\u0430\u0442. \u0426\u0435\u043B\u044C: {{count}} \u0441\u043B\u043E\u0432\u0430",
+    goalReached_one: "\u0426\u0435\u043B\u044C \u043F\u043E \u0441\u043B\u043E\u0432\u0430\u043C \u0434\u043E\u0441\u0442\u0438\u0433\u043D\u0443\u0442\u0430: {{count}} \u0441\u043B\u043E\u0432\u043E.",
+    goalReached_few: "\u0426\u0435\u043B\u044C \u043F\u043E \u0441\u043B\u043E\u0432\u0430\u043C \u0434\u043E\u0441\u0442\u0438\u0433\u043D\u0443\u0442\u0430: {{count}} \u0441\u043B\u043E\u0432\u0430.",
+    goalReached_many: "\u0426\u0435\u043B\u044C \u043F\u043E \u0441\u043B\u043E\u0432\u0430\u043C \u0434\u043E\u0441\u0442\u0438\u0433\u043D\u0443\u0442\u0430: {{count}} \u0441\u043B\u043E\u0432.",
+    goalReached_other: "\u0426\u0435\u043B\u044C \u043F\u043E \u0441\u043B\u043E\u0432\u0430\u043C \u0434\u043E\u0441\u0442\u0438\u0433\u043D\u0443\u0442\u0430: {{count}} \u0441\u043B\u043E\u0432\u0430.",
     wordsOfGoal: "{{n}} / {{goal}} \u0441\u043B\u043E\u0432",
     finished: "\u0417\u0430\u0432\u0435\u0440\u0448\u0451\u043D",
-    finishedStats: "+{{n}} \u0441\u043B\u043E\u0432 \xB7 {{minutes}} \u043C\u0438\u043D",
+    finishedStats_one: "+{{count}} \u0441\u043B\u043E\u0432\u043E \xB7 {{minutes}} \u043C\u0438\u043D",
+    finishedStats_few: "+{{count}} \u0441\u043B\u043E\u0432\u0430 \xB7 {{minutes}} \u043C\u0438\u043D",
+    finishedStats_many: "+{{count}} \u0441\u043B\u043E\u0432 \xB7 {{minutes}} \u043C\u0438\u043D",
+    finishedStats_other: "+{{count}} \u0441\u043B\u043E\u0432\u0430 \xB7 {{minutes}} \u043C\u0438\u043D",
     viewSummary: "\u041F\u043E\u043A\u0430\u0437\u0430\u0442\u044C \u0438\u0442\u043E\u0433\u0438",
     close: "\u0417\u0430\u043A\u0440\u044B\u0442\u044C"
   },
@@ -11888,9 +11993,11 @@ var ja_default = {
       sprint: "\u30B9\u30D7\u30EA\u30F3\u30C8",
       sprintReady: "\u6E96\u5099\u5B8C\u4E86 \xB7 {{minutes}}\u5206",
       sprintRunning: "\u30B9\u30D7\u30EA\u30F3\u30C8\u4E2D",
-      quickStart: "\u30AF\u30A4\u30C3\u30AF\u30B9\u30BF\u30FC\u30C8\uFF1A{{minutes}}\u5206",
+      quickStart_one: "\u30AF\u30A4\u30C3\u30AF\u30B9\u30BF\u30FC\u30C8\uFF1A{{count}}\u5206",
+      quickStart_other: "\u30AF\u30A4\u30C3\u30AF\u30B9\u30BF\u30FC\u30C8\uFF1A{{count}}\u5206",
       moreActions: "\u305D\u306E\u4ED6\u306E\u64CD\u4F5C",
-      sprintReadyGoal: "\u6E96\u5099\u5B8C\u4E86 \xB7 {{words}}\u8A9E"
+      sprintReadyGoal_one: "\u6E96\u5099\u5B8C\u4E86 \xB7 {{count}}\u8A9E",
+      sprintReadyGoal_other: "\u6E96\u5099\u5B8C\u4E86 \xB7 {{count}}\u8A9E"
     },
     toggleCounts: "\u6587\u66F8\u6570\u3092\u8868\u793A",
     fsEmpty: "\u3053\u306E\u30D7\u30ED\u30B8\u30A7\u30AF\u30C8\u30D5\u30A9\u30EB\u30C0\u306B\u306F\u307E\u3060\u6587\u66F8\u304C\u3042\u308A\u307E\u305B\u3093\u3002\u8FFD\u52A0\u3055\u308C\u305F\u30D5\u30A1\u30A4\u30EB\u306F\u81EA\u52D5\u7684\u306B\u3053\u3053\u306B\u8868\u793A\u3055\u308C\u307E\u3059\u3002",
@@ -12024,19 +12131,24 @@ var ja_default = {
   },
   sprint: {
     alreadyRunning: "\u30B9\u30D7\u30EA\u30F3\u30C8\u306F\u65E2\u306B\u5B9F\u884C\u4E2D\u3067\u3059\u3002\u65B0\u3057\u3044\u30B9\u30D7\u30EA\u30F3\u30C8\u3092\u958B\u59CB\u3059\u308B\u524D\u306B\u505C\u6B62\u3057\u3066\u304F\u3060\u3055\u3044\u3002",
-    started: "\u30B9\u30D7\u30EA\u30F3\u30C8\u958B\u59CB\uFF1A{{minutes}} \u5206",
+    started_one: "\u30B9\u30D7\u30EA\u30F3\u30C8\u958B\u59CB\uFF1A{{count}} \u5206",
+    started_other: "\u30B9\u30D7\u30EA\u30F3\u30C8\u958B\u59CB\uFF1A{{count}} \u5206",
     complete: "\u30B9\u30D7\u30EA\u30F3\u30C8\u5B8C\u4E86\uFF01\u304A\u75B2\u308C\u3055\u307E\u3067\u3057\u305F\u3002",
-    words: "+{{n}} \u8A9E",
+    words_one: "+{{count}} \u8A9E",
+    words_other: "+{{count}} \u8A9E",
     header: "\u57F7\u7B46\u30B9\u30D7\u30EA\u30F3\u30C8",
     pauseTitle: "\u30B9\u30D7\u30EA\u30F3\u30C8\u3092\u4E00\u6642\u505C\u6B62",
     stopTitle: "\u30B9\u30D7\u30EA\u30F3\u30C8\u505C\u6B62",
     startTitle: "\u30B9\u30D7\u30EA\u30F3\u30C8\u3092\u958B\u59CB",
     resumeTitle: "\u30B9\u30D7\u30EA\u30F3\u30C8\u3092\u518D\u958B",
-    startedGoal: "\u30B9\u30D7\u30EA\u30F3\u30C8\u958B\u59CB\u3002\u76EE\u6A19\uFF1A{{words}} \u8A9E",
-    goalReached: "\u8A9E\u6570\u76EE\u6A19\u3092\u9054\u6210\u3057\u307E\u3057\u305F\uFF1A{{words}} \u8A9E\u3002",
+    startedGoal_one: "\u30B9\u30D7\u30EA\u30F3\u30C8\u958B\u59CB\u3002\u76EE\u6A19\uFF1A{{count}} \u8A9E",
+    startedGoal_other: "\u30B9\u30D7\u30EA\u30F3\u30C8\u958B\u59CB\u3002\u76EE\u6A19\uFF1A{{count}} \u8A9E",
+    goalReached_one: "\u8A9E\u6570\u76EE\u6A19\u3092\u9054\u6210\u3057\u307E\u3057\u305F\uFF1A{{count}} \u8A9E\u3002",
+    goalReached_other: "\u8A9E\u6570\u76EE\u6A19\u3092\u9054\u6210\u3057\u307E\u3057\u305F\uFF1A{{count}} \u8A9E\u3002",
     wordsOfGoal: "{{n}} / {{goal}} \u8A9E",
     finished: "\u7D42\u4E86",
-    finishedStats: "+{{n}} \u8A9E \xB7 {{minutes}} \u5206",
+    finishedStats_one: "+{{count}} \u8A9E \xB7 {{minutes}} \u5206",
+    finishedStats_other: "+{{count}} \u8A9E \xB7 {{minutes}} \u5206",
     viewSummary: "\u30B5\u30DE\u30EA\u30FC\u3092\u8868\u793A",
     close: "\u9589\u3058\u308B"
   },
@@ -12830,9 +12942,11 @@ var de_default = {
       sprint: "Sprint",
       sprintReady: "Bereit \xB7 {{minutes}} Min.",
       sprintRunning: "Sprint l\xE4uft",
-      quickStart: "Schnellstart: {{minutes}} Minuten",
+      quickStart_one: "Schnellstart: {{count}} Minute",
+      quickStart_other: "Schnellstart: {{count}} Minuten",
       moreActions: "Weitere Aktionen",
-      sprintReadyGoal: "Bereit \xB7 {{words}} W\xF6rter"
+      sprintReadyGoal_one: "Bereit \xB7 {{count}} Wort",
+      sprintReadyGoal_other: "Bereit \xB7 {{count}} W\xF6rter"
     },
     toggleCounts: "Dokumentanzahl anzeigen",
     fsEmpty: "Dieser Projektordner enth\xE4lt noch keine Dokumente. Hinzugef\xFCgte Dateien erscheinen hier automatisch.",
@@ -12966,19 +13080,24 @@ var de_default = {
   },
   sprint: {
     alreadyRunning: "Ein Sprint l\xE4uft bereits. Beende ihn, bevor du einen neuen startest.",
-    started: "Sprint gestartet: {{minutes}} Minuten",
+    started_one: "Sprint gestartet: {{count}} Minute",
+    started_other: "Sprint gestartet: {{count}} Minuten",
     complete: "Sprint abgeschlossen! Tolle Arbeit.",
-    words: "+{{n}} W\xF6rter",
+    words_one: "+{{count}} Wort",
+    words_other: "+{{count}} W\xF6rter",
     header: "Schreib-Sprint",
     pauseTitle: "Sprint pausieren",
     stopTitle: "Sprint beenden",
     startTitle: "Sprint starten",
     resumeTitle: "Sprint fortsetzen",
-    startedGoal: "Sprint gestartet. Ziel: {{words}} W\xF6rter",
-    goalReached: "Wortziel erreicht: {{words}} W\xF6rter.",
+    startedGoal_one: "Sprint gestartet. Ziel: {{count}} Wort",
+    startedGoal_other: "Sprint gestartet. Ziel: {{count}} W\xF6rter",
+    goalReached_one: "Wortziel erreicht: {{count}} Wort.",
+    goalReached_other: "Wortziel erreicht: {{count}} W\xF6rter.",
     wordsOfGoal: "{{n}} / {{goal}} W\xF6rter",
     finished: "Beendet",
-    finishedStats: "+{{n}} W\xF6rter \xB7 {{minutes}} Min.",
+    finishedStats_one: "+{{count}} Wort \xB7 {{minutes}} Min.",
+    finishedStats_other: "+{{count}} W\xF6rter \xB7 {{minutes}} Min.",
     viewSummary: "Zusammenfassung anzeigen",
     close: "Schlie\xDFen"
   },
@@ -13772,9 +13891,11 @@ var ko_default = {
       sprint: "\uC2A4\uD504\uB9B0\uD2B8",
       sprintReady: "\uC900\uBE44\uB428 \xB7 {{minutes}}\uBD84",
       sprintRunning: "\uC2A4\uD504\uB9B0\uD2B8 \uC9C4\uD589 \uC911",
-      quickStart: "\uBE60\uB978 \uC2DC\uC791: {{minutes}}\uBD84",
+      quickStart_one: "\uBE60\uB978 \uC2DC\uC791: {{count}}\uBD84",
+      quickStart_other: "\uBE60\uB978 \uC2DC\uC791: {{count}}\uBD84",
       moreActions: "\uCD94\uAC00 \uC791\uC5C5",
-      sprintReadyGoal: "\uC900\uBE44\uB428 \xB7 {{words}} \uB2E8\uC5B4"
+      sprintReadyGoal_one: "\uC900\uBE44\uB428 \xB7 {{count}} \uB2E8\uC5B4",
+      sprintReadyGoal_other: "\uC900\uBE44\uB428 \xB7 {{count}} \uB2E8\uC5B4"
     },
     toggleCounts: "\uBB38\uC11C \uC218 \uD45C\uC2DC",
     fsEmpty: "\uC774 \uD504\uB85C\uC81D\uD2B8 \uD3F4\uB354\uC5D0\uB294 \uC544\uC9C1 \uBB38\uC11C\uAC00 \uC5C6\uC2B5\uB2C8\uB2E4. \uCD94\uAC00\uB41C \uD30C\uC77C\uC740 \uC5EC\uAE30\uC5D0 \uC790\uB3D9\uC73C\uB85C \uD45C\uC2DC\uB429\uB2C8\uB2E4.",
@@ -13908,19 +14029,24 @@ var ko_default = {
   },
   sprint: {
     alreadyRunning: "\uC774\uBBF8 \uC9C4\uD589 \uC911\uC778 \uC2A4\uD504\uB9B0\uD2B8\uAC00 \uC788\uC2B5\uB2C8\uB2E4. \uC0C8 \uC2A4\uD504\uB9B0\uD2B8\uB97C \uC2DC\uC791\uD558\uAE30 \uC804\uC5D0 \uC911\uC9C0\uD558\uC138\uC694.",
-    started: "\uC2A4\uD504\uB9B0\uD2B8 \uC2DC\uC791: {{minutes}}\uBD84",
+    started_one: "\uC2A4\uD504\uB9B0\uD2B8 \uC2DC\uC791: {{count}}\uBD84",
+    started_other: "\uC2A4\uD504\uB9B0\uD2B8 \uC2DC\uC791: {{count}}\uBD84",
     complete: "\uC2A4\uD504\uB9B0\uD2B8 \uC644\uB8CC! \uC798\uD558\uC168\uC2B5\uB2C8\uB2E4.",
-    words: "+{{n}} \uB2E8\uC5B4",
+    words_one: "+{{count}} \uB2E8\uC5B4",
+    words_other: "+{{count}} \uB2E8\uC5B4",
     header: "\uAE00\uC4F0\uAE30 \uC2A4\uD504\uB9B0\uD2B8",
     pauseTitle: "\uC2A4\uD504\uB9B0\uD2B8 \uC77C\uC2DC\uC815\uC9C0",
     stopTitle: "\uC2A4\uD504\uB9B0\uD2B8 \uC911\uC9C0",
     startTitle: "\uC2A4\uD504\uB9B0\uD2B8 \uC2DC\uC791",
     resumeTitle: "\uC2A4\uD504\uB9B0\uD2B8 \uC7AC\uAC1C",
-    startedGoal: "\uC2A4\uD504\uB9B0\uD2B8 \uC2DC\uC791. \uBAA9\uD45C: {{words}} \uB2E8\uC5B4",
-    goalReached: "\uB2E8\uC5B4 \uC218 \uBAA9\uD45C \uB2EC\uC131: {{words}} \uB2E8\uC5B4.",
+    startedGoal_one: "\uC2A4\uD504\uB9B0\uD2B8 \uC2DC\uC791. \uBAA9\uD45C: {{count}} \uB2E8\uC5B4",
+    startedGoal_other: "\uC2A4\uD504\uB9B0\uD2B8 \uC2DC\uC791. \uBAA9\uD45C: {{count}} \uB2E8\uC5B4",
+    goalReached_one: "\uB2E8\uC5B4 \uC218 \uBAA9\uD45C \uB2EC\uC131: {{count}} \uB2E8\uC5B4.",
+    goalReached_other: "\uB2E8\uC5B4 \uC218 \uBAA9\uD45C \uB2EC\uC131: {{count}} \uB2E8\uC5B4.",
     wordsOfGoal: "{{n}} / {{goal}} \uB2E8\uC5B4",
     finished: "\uC885\uB8CC\uB428",
-    finishedStats: "+{{n}} \uB2E8\uC5B4 \xB7 {{minutes}}\uBD84",
+    finishedStats_one: "+{{count}} \uB2E8\uC5B4 \xB7 {{minutes}}\uBD84",
+    finishedStats_other: "+{{count}} \uB2E8\uC5B4 \xB7 {{minutes}}\uBD84",
     viewSummary: "\uC694\uC57D \uBCF4\uAE30",
     close: "\uB2EB\uAE30"
   },
@@ -15804,7 +15930,7 @@ var ControlStrip = class {
     let label = t2("binder.strip.sprint");
     if (timer.isActive()) {
       const minutes = timer.getDurationMinutes();
-      const ready = minutes !== null ? t2("binder.strip.sprintReady", { minutes }) : t2("binder.strip.sprintReadyGoal", { words: (_a2 = timer.getWordCountGoal()) != null ? _a2 : 0 });
+      const ready = minutes !== null ? t2("binder.strip.sprintReady", { minutes }) : t2("binder.strip.sprintReadyGoal", { count: (_a2 = timer.getWordCountGoal()) != null ? _a2 : 0 });
       label = timer.isReady() ? ready : t2("binder.strip.sprintRunning");
     }
     this.sprintChip.createSpan({ text: label });
@@ -15818,7 +15944,7 @@ var ControlStrip = class {
     }));
     menu.addSeparator();
     for (const mins of [10, 15, 25]) {
-      menu.addItem((i2) => i2.setTitle(t2("binder.strip.quickStart", { minutes: mins })).setIcon("timer").onClick(() => {
+      menu.addItem((i2) => i2.setTitle(t2("binder.strip.quickStart", { count: mins })).setIcon("timer").onClick(() => {
         this.plugin.sprintTimer.setup(mins);
       }));
     }
@@ -22521,7 +22647,7 @@ var SprintTimer = class {
     this.updateDisplay();
     this.plugin.studioEvents.announceSprintChanged();
     if (wasReady) {
-      new import_obsidian24.Notice(this.state.durationMinutes !== null ? t2("sprint.started", { minutes: this.state.durationMinutes }) : t2("sprint.startedGoal", { words: (_a2 = this.state.wordCountGoal) != null ? _a2 : 0 }));
+      new import_obsidian24.Notice(this.state.durationMinutes !== null ? t2("sprint.started", { count: this.state.durationMinutes }) : t2("sprint.startedGoal", { count: (_a2 = this.state.wordCountGoal) != null ? _a2 : 0 }));
     }
   }
   stop() {
@@ -22629,7 +22755,7 @@ var SprintTimer = class {
     if (this.plugin.settings.soundNotifications) {
       this.playBell();
     }
-    new import_obsidian24.Notice(t2("sprint.goalReached", { words: (_a2 = s.wordCountGoal) != null ? _a2 : 0 }), 5e3);
+    new import_obsidian24.Notice(t2("sprint.goalReached", { count: (_a2 = s.wordCountGoal) != null ? _a2 : 0 }), 5e3);
   }
   // The time limit ran out. Nothing here may take keyboard focus: the overlay
   // changes to its finished state and the summary waits for a click (#451)
@@ -22678,7 +22804,7 @@ var SprintTimer = class {
       if (wcEl) {
         const words = this.getWordsWritten();
         const goal = (_c = this.state) == null ? void 0 : _c.wordCountGoal;
-        wcEl.textContent = goal ? t2("sprint.wordsOfGoal", { n: words, goal }) : t2("sprint.words", { n: words });
+        wcEl.textContent = goal ? t2("sprint.wordsOfGoal", { n: words, goal }) : t2("sprint.words", { count: words });
         wcEl.toggleClass("is-goal-reached", !!goal && words >= goal);
       }
       const pauseBtn = this.floatingEl.querySelector(".ws-sprint-pause");
@@ -22706,7 +22832,7 @@ var SprintTimer = class {
     const el = createDiv({ cls: "ws-sprint-floating" });
     el.createDiv({ cls: "ws-sprint-header", text: t2("sprint.header") });
     el.createDiv({ cls: "ws-sprint-time", text: "00:00" });
-    el.createDiv({ cls: "ws-sprint-wc", text: t2("sprint.words", { n: 0 }) });
+    el.createDiv({ cls: "ws-sprint-wc", text: t2("sprint.words", { count: 0 }) });
     const controls = el.createDiv({ cls: "ws-sprint-controls" });
     const pauseBtn = controls.createEl("button", {
       cls: "ws-sprint-pause",
@@ -22743,7 +22869,7 @@ var SprintTimer = class {
     el.createDiv({ cls: "ws-sprint-finished", text: t2("sprint.finished") });
     el.createDiv({
       cls: "ws-sprint-wc",
-      text: t2("sprint.finishedStats", { n: session.wordsWritten, minutes: session.duration })
+      text: t2("sprint.finishedStats", { count: session.wordsWritten, minutes: session.duration })
     });
     const controls = el.createDiv({ cls: "ws-sprint-controls" });
     const viewBtn = controls.createEl("button", { cls: "ws-sprint-view", text: t2("sprint.viewSummary") });
