@@ -139,8 +139,7 @@ export class InsertCitationModal extends Modal {
       row.addEventListener('click', () => { this.selected = i; this.choose(); });
     });
 
-    const active = list.children[this.selected];
-    if (active?.instanceOf(HTMLElement)) active.scrollIntoView({ block: 'nearest' });
+    list.children[this.selected]?.scrollIntoView({ block: 'nearest' });
   }
 
   onClose(): void {
