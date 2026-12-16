@@ -4,6 +4,13 @@ All notable changes to Writing Studio are documented here.
 
 ---
 
+## [Unreleased]
+
+### Fixed
+- Sprint messages now use the right word for the count: "+1 word" and "Sprint started: 1 minute", not "+1 words" and "1 minutes". This covers the sprint overlay, the sprint notices, and the binder's sprint control, in every language.
+
+---
+
 ## [4.1.0] - 2026-11-22
 
 ### Added

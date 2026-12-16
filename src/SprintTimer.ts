@@ -168,8 +168,8 @@ export class SprintTimer {
     this.plugin.studioEvents.announceSprintChanged();
     if (wasReady) {
       new Notice(this.state.durationMinutes !== null
-        ? t('sprint.started', { minutes: this.state.durationMinutes })
-        : t('sprint.startedGoal', { words: this.state.wordCountGoal ?? 0 }));
+        ? t('sprint.started', { count: this.state.durationMinutes })
+        : t('sprint.startedGoal', { count: this.state.wordCountGoal ?? 0 }));
     }
   }
 
@@ -288,7 +288,7 @@ export class SprintTimer {
     if (this.plugin.settings.soundNotifications) {
       this.playBell();
     }
-    new Notice(t('sprint.goalReached', { words: s.wordCountGoal ?? 0 }), 5000);
+    new Notice(t('sprint.goalReached', { count: s.wordCountGoal ?? 0 }), 5000);
   }
 
   // The time limit ran out. Nothing here may take keyboard focus: the overlay
@@ -340,7 +340,7 @@ export class SprintTimer {
         const goal = this.state?.wordCountGoal;
         wcEl.textContent = goal
           ? t('sprint.wordsOfGoal', { n: words, goal })
-          : t('sprint.words', { n: words });
+          : t('sprint.words', { count: words });
         wcEl.toggleClass('is-goal-reached', !!goal && words >= goal);
       }
 
@@ -372,7 +372,7 @@ export class SprintTimer {
     const el = createDiv({ cls: 'ws-sprint-floating' });
     el.createDiv({ cls: 'ws-sprint-header', text: t('sprint.header') });
     el.createDiv({ cls: 'ws-sprint-time', text: '00:00' });
-    el.createDiv({ cls: 'ws-sprint-wc', text: t('sprint.words', { n: 0 }) });
+    el.createDiv({ cls: 'ws-sprint-wc', text: t('sprint.words', { count: 0 }) });
 
     const controls = el.createDiv({ cls: 'ws-sprint-controls' });
     const pauseBtn = controls.createEl('button', {
@@ -413,7 +413,7 @@ export class SprintTimer {
     el.createDiv({ cls: 'ws-sprint-finished', text: t('sprint.finished') });
     el.createDiv({
       cls: 'ws-sprint-wc',
-      text: t('sprint.finishedStats', { n: session.wordsWritten, minutes: session.duration }),
+      text: t('sprint.finishedStats', { count: session.wordsWritten, minutes: session.duration }),
     });
 
     const controls = el.createDiv({ cls: 'ws-sprint-controls' });

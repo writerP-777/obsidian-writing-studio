@@ -15,6 +15,12 @@ function lookup(obj: { [key: string]: JsonNode }, key: string): string {
 
 export function t(key: string, vars?: Record<string, string | number>): string {
   let value = lookup(en as { [key: string]: JsonNode }, key);
+  // A counted message has no bare key, only plural forms (key_one, key_other).
+  if (value === key && typeof vars?.count === 'number') {
+    const form = new Intl.PluralRules('en').select(vars.count);
+    value = lookup(en as { [key: string]: JsonNode }, `${key}_${form}`);
+    if (value === `${key}_${form}`) value = key;
+  }
   if (vars) {
     for (const [k, v] of Object.entries(vars)) {
       value = value.replace(new RegExp(`\\{\\{${k}\\}\\}`, 'g'), String(v));

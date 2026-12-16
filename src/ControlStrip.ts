@@ -89,7 +89,7 @@ export class ControlStrip {
       const minutes = timer.getDurationMinutes();
       const ready = minutes !== null
         ? t('binder.strip.sprintReady', { minutes })
-        : t('binder.strip.sprintReadyGoal', { words: timer.getWordCountGoal() ?? 0 });
+        : t('binder.strip.sprintReadyGoal', { count: timer.getWordCountGoal() ?? 0 });
       label = timer.isReady() ? ready : t('binder.strip.sprintRunning');
     }
     this.sprintChip.createSpan({ text: label });
@@ -104,7 +104,7 @@ export class ControlStrip {
     }));
     menu.addSeparator();
     for (const mins of [10, 15, 25]) {
-      menu.addItem(i => i.setTitle(t('binder.strip.quickStart', { minutes: mins })).setIcon('timer').onClick(() => {
+      menu.addItem(i => i.setTitle(t('binder.strip.quickStart', { count: mins })).setIcon('timer').onClick(() => {
         this.plugin.sprintTimer.setup(mins);
       }));
     }
