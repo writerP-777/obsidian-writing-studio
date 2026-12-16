@@ -14680,7 +14680,7 @@ var ProjectModal = class extends import_obsidian3.Modal {
     cancelBtn.onclick = () => this.close();
     contentEl.addEventListener("keydown", (e) => {
       var _a3;
-      if (e.key !== "Enter" || e.isComposing || !((_a3 = e.targetNode) == null ? void 0 : _a3.instanceOf(HTMLInputElement))) return;
+      if (e.key !== "Enter" || e.isComposing || ((_a3 = e.targetNode) == null ? void 0 : _a3.nodeName) !== "INPUT") return;
       e.preventDefault();
       submitBtn.click();
     });
@@ -22923,6 +22923,7 @@ var InsertCitationModal = class extends import_obsidian25.Modal {
     this.onChoose(text);
   }
   renderList() {
+    var _a2;
     const list = this.listEl;
     if (!list) return;
     list.empty();
@@ -22965,8 +22966,7 @@ var InsertCitationModal = class extends import_obsidian25.Modal {
         this.choose();
       });
     });
-    const active = list.children[this.selected];
-    if (active == null ? void 0 : active.instanceOf(HTMLElement)) active.scrollIntoView({ block: "nearest" });
+    (_a2 = list.children[this.selected]) == null ? void 0 : _a2.scrollIntoView({ block: "nearest" });
   }
   onClose() {
     this.contentEl.empty();
@@ -23110,7 +23110,7 @@ var AddSourceModal = class extends import_obsidian26.Modal {
     this.showTypedFields();
     contentEl.addEventListener("keydown", (e) => {
       var _a3;
-      if (e.key !== "Enter" || e.isComposing || !((_a3 = e.targetNode) == null ? void 0 : _a3.instanceOf(HTMLInputElement))) return;
+      if (e.key !== "Enter" || e.isComposing || ((_a3 = e.targetNode) == null ? void 0 : _a3.nodeName) !== "INPUT") return;
       e.preventDefault();
       addBtn.click();
     });
