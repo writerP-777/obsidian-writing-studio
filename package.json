@@ -15,11 +15,11 @@
   },
   "overrides": {
     "@codemirror/state": "6.7.6",
-    "@codemirror/view": "6.44.2"
+    "@codemirror/view": "6.44.3"
   },
   "devDependencies": {
     "@codemirror/state": "6.7.6",
-    "@codemirror/view": "6.44.2",
+    "@codemirror/view": "6.44.3",
     "@types/jest": "^30.0.0",
     "@types/node": "^26.6.12",
     "esbuild": "0.28.2",
