@@ -31,7 +31,8 @@ import { TitlePromptModal } from './modals/TitlePromptModal';
 import { MergeSectionsModal } from './modals/MergeSectionsModal';
 import { FindReplaceModal } from './modals/FindReplaceModal';
 import { RenameCitekeyModal } from './modals/RenameCitekeyModal';
-import { splitSection, suggestSplitTitle, mergeSections } from './src/sectionEdit';
+import { splitSection, suggestSplitTitle } from './src/sectionEdit';
+import { runMerge } from './src/sectionMerge';
 import { rewriteCitekey, countKeyUses } from './src/citekeyRename';
 import type { ReplaceRecord } from './src/projectSearch';
 import { inManuscriptZone, isManuscriptPath, listManuscriptDocs, listResearchDocs } from './src/manuscriptTree';
@@ -743,14 +744,32 @@ export default class WritingStudioPlugin extends Plugin {
 
   // Merge the next section into this one. The second file goes to the
   // trash by the user's "Deleted files" setting — never deleted outright.
+  // If that step fails, the merge is undone (src/sectionMerge.ts) so the
+  // second section's text never sits in the manuscript twice.
   mergeWithNext(first: TFile, second: TFile): void {
+    const firstTitle = this.docTitle(first);
     const secondTitle = this.docTitle(second);
-    new MergeSectionsModal(this.app, this.docTitle(first), secondTitle, async (addHeading) => {
-      const a = await this.app.vault.read(first);
-      const b = await this.app.vault.read(second);
-      await this.app.vault.modify(first, mergeSections(a, b, { headingTitle: addHeading ? secondTitle : null }));
-      await this.app.fileManager.trashFile(second);
-      new Notice(t('sections.mergeDone', { second: secondTitle }));
+    new MergeSectionsModal(this.app, firstTitle, secondTitle, async (addHeading) => {
+      const { vault, fileManager } = this.app;
+      const outcome = await runMerge({
+        readFirst: () => vault.read(first),
+        readSecond: () => vault.read(second),
+        writeFirst: (text) => vault.modify(first, text),
+        restoreFirst: async (expected, original) =>
+          (await vault.process(first, (now) => (now === expected ? original : now))) === original,
+        trashSecond: () => fileManager.trashFile(second),
+        secondExists: () => vault.adapter.exists(second.path),
+      }, { headingTitle: addHeading ? secondTitle : null });
+
+      if (outcome.error !== undefined) console.error('[Writing Studio]', outcome.error);
+      if (outcome.kind === 'merged') {
+        new Notice(t('sections.mergeDone', { second: secondTitle }));
+      } else if (outcome.kind === 'undone') {
+        new Notice(t('sections.mergeUndone', { second: secondTitle }), 10000);
+      } else {
+        // Stays until clicked: the writer has to delete the second file.
+        new Notice(t('sections.mergeDoubled', { first: firstTitle, second: secondTitle }), 0);
+      }
     }).open();
   }
 

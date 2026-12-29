@@ -898,7 +898,9 @@
     "mergeHeadingToggle": "Add \"{{second}}\" as a heading where the two join",
     "mergeTrashHint": "The second file goes to the trash, so you can get it back.",
     "mergeBtn": "Merge",
-    "mergeDone": "Merged. \"{{second}}\" is in the trash."
+    "mergeDone": "Merged. \"{{second}}\" is in the trash.",
+    "mergeUndone": "Not merged. \"{{second}}\" could not be moved to the trash, so both sections are as they were.",
+    "mergeDoubled": "\"{{second}}\" could not be moved to the trash. Its text is now also at the end of \"{{first}}\". Delete \"{{second}}\" yourself, or the text will appear twice."
   },
   "findReplace": {
     "title": "Find and replace in project",

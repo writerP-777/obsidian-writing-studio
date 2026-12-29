@@ -914,7 +914,9 @@
     "mergeHeadingToggle": "Adicionar “{{second}}” como título no ponto de junção",
     "mergeTrashHint": "O segundo arquivo vai para a lixeira, então você pode recuperá-lo.",
     "mergeBtn": "Mesclar",
-    "mergeDone": "Mesclado. “{{second}}” está na lixeira."
+    "mergeDone": "Mesclado. “{{second}}” está na lixeira.",
+    "mergeUndone": "Não mesclado. Não foi possível mover “{{second}}” para a lixeira, então as duas seções continuam como estavam.",
+    "mergeDoubled": "Não foi possível mover “{{second}}” para a lixeira. O texto dele agora também está no fim de “{{first}}”. Exclua “{{second}}” você mesmo, ou o texto aparecerá duas vezes."
   },
   "findReplace": {
     "title": "Localizar e substituir no projeto",

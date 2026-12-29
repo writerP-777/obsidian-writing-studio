@@ -914,7 +914,9 @@
     "mergeHeadingToggle": "在衔接处把“{{second}}”添加为标题",
     "mergeTrashHint": "第二个文件会移到回收站，因此可以找回。",
     "mergeBtn": "合并",
-    "mergeDone": "已合并。“{{second}}”已在回收站中。"
+    "mergeDone": "已合并。“{{second}}”已在回收站中。",
+    "mergeUndone": "未合并。无法将“{{second}}”移到回收站，因此两个章节都保持原样。",
+    "mergeDoubled": "无法将“{{second}}”移到回收站。它的文字现在也在“{{first}}”的末尾。请自行删除“{{second}}”，否则这段文字会出现两次。"
   },
   "findReplace": {
     "title": "在项目中查找和替换",

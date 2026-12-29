@@ -8,6 +8,7 @@ All notable changes to Writing Studio are documented here.
 
 ### Fixed
 - Sprint messages now use the right word for the count: "+1 word" and "Sprint started: 1 minute", not "+1 words" and "1 minutes". This covers the sprint overlay, the sprint notices, and the binder's sprint control, in every language.
+- **Merge with next section** no longer leaves text in the manuscript twice when the second file cannot be moved to the trash. The merge is undone, both sections stay as they were, and a notice says so. Before, the first section kept the merged text while the second file stayed in the binder, and the notice could still say it was in the trash.
 
 ---
 

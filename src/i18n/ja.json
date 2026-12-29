@@ -914,7 +914,9 @@
     "mergeHeadingToggle": "つなぎ目に「{{second}}」を見出しとして追加",
     "mergeTrashHint": "2つ目のファイルはゴミ箱に移動するので、あとから戻せます。",
     "mergeBtn": "結合",
-    "mergeDone": "結合しました。「{{second}}」はゴミ箱にあります。"
+    "mergeDone": "結合しました。「{{second}}」はゴミ箱にあります。",
+    "mergeUndone": "結合しませんでした。「{{second}}」をゴミ箱に移動できなかったため、どちらのセクションも元のままです。",
+    "mergeDoubled": "「{{second}}」をゴミ箱に移動できませんでした。その本文は「{{first}}」の末尾にも入っています。「{{second}}」を自分で削除しないと、本文が2回表示されます。"
   },
   "findReplace": {
     "title": "プロジェクト内で検索と置換",

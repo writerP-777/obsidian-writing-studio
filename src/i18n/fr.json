@@ -914,7 +914,9 @@
     "mergeHeadingToggle": "Ajouter « {{second}} » comme titre à la jonction",
     "mergeTrashHint": "Le second fichier va à la corbeille, vous pourrez donc le récupérer.",
     "mergeBtn": "Fusionner",
-    "mergeDone": "Fusion effectuée. « {{second}} » est dans la corbeille."
+    "mergeDone": "Fusion effectuée. « {{second}} » est dans la corbeille.",
+    "mergeUndone": "Fusion annulée. « {{second}} » n’a pas pu être placé dans la corbeille ; les deux sections sont restées telles quelles.",
+    "mergeDoubled": "« {{second}} » n’a pas pu être placé dans la corbeille. Son texte se trouve maintenant aussi à la fin de « {{first}} ». Supprimez « {{second}} » vous-même, sinon le texte apparaîtra deux fois."
   },
   "findReplace": {
     "title": "Rechercher et remplacer dans le projet",
