@@ -4,8 +4,8 @@ import { t } from '../src/i18n';
 
 // Confirms a merge of two neighbouring sections: says what the result is
 // named, offers to keep the second title as a heading at the join, and
-// states plainly that the second file goes to the trash (never deleted
-// outright), so the writer knows the way back before clicking.
+// states plainly that the second file is then removed by the "Deleted
+// files" setting, so the writer knows what happens to it before clicking.
 export class MergeSectionsModal extends Modal {
   private readonly first: string;
   private readonly second: string;

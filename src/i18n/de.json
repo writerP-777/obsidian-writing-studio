@@ -912,9 +912,11 @@
     "mergeTitle": "Abschnitte zusammenführen",
     "mergeMessage": "„{{first}}“ und „{{second}}“ werden ein Abschnitt namens „{{first}}“.",
     "mergeHeadingToggle": "„{{second}}“ als Überschrift an der Nahtstelle einfügen",
-    "mergeTrashHint": "Die zweite Datei kommt in den Papierkorb, Sie können sie also zurückholen.",
+    "mergeTrashHint": "Die zweite Datei wird danach entfernt, gemäß der Obsidian-Einstellung „Gelöschte Dateien“.",
     "mergeBtn": "Zusammenführen",
-    "mergeDone": "Zusammengeführt. „{{second}}“ liegt im Papierkorb."
+    "mergeDone": "Zusammengeführt. „{{second}}“ wurde entfernt.",
+    "mergeUndone": "Nicht zusammengeführt. „{{second}}“ konnte nicht entfernt werden, beide Abschnitte sind daher unverändert.",
+    "mergeDoubled": "„{{second}}“ konnte nicht entfernt werden. Der Text steht jetzt auch am Ende von „{{first}}“. Löschen Sie „{{second}}“ selbst, sonst erscheint der Text doppelt."
   },
   "findReplace": {
     "title": "Im Projekt suchen und ersetzen",

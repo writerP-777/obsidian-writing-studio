@@ -912,9 +912,11 @@
     "mergeTitle": "Fusionner des sections",
     "mergeMessage": "« {{first}} » et « {{second}} » deviennent une seule section nommée « {{first}} ».",
     "mergeHeadingToggle": "Ajouter « {{second}} » comme titre à la jonction",
-    "mergeTrashHint": "Le second fichier va à la corbeille, vous pourrez donc le récupérer.",
+    "mergeTrashHint": "Le second fichier est ensuite retiré, selon le réglage « Fichiers supprimés » d’Obsidian.",
     "mergeBtn": "Fusionner",
-    "mergeDone": "Fusion effectuée. « {{second}} » est dans la corbeille."
+    "mergeDone": "Fusion effectuée. « {{second}} » a été retiré.",
+    "mergeUndone": "Fusion annulée. « {{second}} » n’a pas pu être retiré ; les deux sections sont restées telles quelles.",
+    "mergeDoubled": "« {{second}} » n’a pas pu être retiré. Son texte se trouve maintenant aussi à la fin de « {{first}} ». Supprimez « {{second}} » vous-même, sinon le texte apparaîtra deux fois."
   },
   "findReplace": {
     "title": "Rechercher et remplacer dans le projet",

@@ -912,9 +912,11 @@
     "mergeTitle": "セクションを結合",
     "mergeMessage": "「{{first}}」と「{{second}}」は「{{first}}」という1つのセクションになります。",
     "mergeHeadingToggle": "つなぎ目に「{{second}}」を見出しとして追加",
-    "mergeTrashHint": "2つ目のファイルはゴミ箱に移動するので、あとから戻せます。",
+    "mergeTrashHint": "2つ目のファイルはその後、Obsidianの「削除済みファイル」設定に従って削除されます。",
     "mergeBtn": "結合",
-    "mergeDone": "結合しました。「{{second}}」はゴミ箱にあります。"
+    "mergeDone": "結合しました。「{{second}}」は削除されました。",
+    "mergeUndone": "結合しませんでした。「{{second}}」を削除できなかったため、どちらのセクションも元のままです。",
+    "mergeDoubled": "「{{second}}」を削除できませんでした。その本文は「{{first}}」の末尾にも入っています。「{{second}}」を自分で削除しないと、本文が2回表示されます。"
   },
   "findReplace": {
     "title": "プロジェクト内で検索と置換",

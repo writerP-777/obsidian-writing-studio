@@ -52,6 +52,7 @@ src/
   mdMask.ts                ← code ranges (fences, inline) that citation/footnote/search scans skip
   markdown.ts              ← shared block-level Markdown → HTML converter
   sectionEdit.ts           ← pure split-at-offset and merge for sections (footnote defs carried/renumbered)
+  sectionMerge.ts          ← the merge's file steps behind a narrow seam; undoes the merge when the trash step fails
   projectSearch.ts         ← pure project-wide find (body only), selective replace, and undo planning
   citekeyRename.ts         ← pure citekey validation and `@old` → `@new` rewrite across citations
   commands.ts              ← the command palette as data (ids are permanent)
@@ -223,12 +224,17 @@ definitions move with the half that uses them and are copied when both do. Offer
 manuscript document of the active project (`isManuscriptPath`).
 Prefer: *split section*. Avoid: *cut*, *break*.
 
-**Merge** (`mergeSections`)
+**Merge** (`mergeSections`, `runMerge` in `src/sectionMerge.ts`)
 The next document in the same folder is appended after one blank line; the first document's
-properties win; colliding footnote labels are renumbered in the second; the second file goes to
-the vault trash (`fileManager.trashFile`, honoring the user's "Deleted files" setting). One
+properties win; colliding footnote labels are renumbered in the second; the second file is
+removed by `fileManager.trashFile`, which follows the user's "Deleted files" setting (system
+trash, `.trash` folder, or permanent delete — so UI copy says *removed*, never *in the trash*). One
 direction only: *merge with next*. Not offered on the last document in a folder, on folders, or
-in Research.
+in Research. The order is write first, trash second, and never the reverse. **A failed trash
+step undoes the merge**: if `trashFile` resolves to `false` or throws and the second file is
+still on disk, the first document is put back to its earlier text, unless it changed in the
+meantime — then it is left alone and the notice tells the writer to delete the second file.
+Only an explicit `false` counts as failure (older Obsidian resolves with no value).
 
 **Find and replace in project** (`src/projectSearch.ts`, `FindReplaceModal`)
 Searches document bodies only — properties and code (`mdMask`) are never matched. Replace is
