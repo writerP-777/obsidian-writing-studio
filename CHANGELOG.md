@@ -6,9 +6,12 @@ All notable changes to Writing Studio are documented here.
 
 ## [Unreleased]
 
+### Changed
+- The merge dialog and its notices no longer say the second file goes to the trash. They now say it is removed following your "Deleted files" setting in Obsidian, which is also true when that setting is "Permanently delete".
+
 ### Fixed
 - Sprint messages now use the right word for the count: "+1 word" and "Sprint started: 1 minute", not "+1 words" and "1 minutes". This covers the sprint overlay, the sprint notices, and the binder's sprint control, in every language.
-- **Merge with next section** no longer leaves text in the manuscript twice when the second file cannot be moved to the trash. The merge is undone, both sections stay as they were, and a notice says so. Before, the first section kept the merged text while the second file stayed in the binder, and the notice could still say it was in the trash.
+- **Merge with next section** no longer leaves text in the manuscript twice when the second file cannot be removed (for example, because another program holds it open). The merge is undone, both sections stay as they were, and a notice says so. Before, the first section kept the merged text while the second file stayed in the binder, and the notice could still say it was in the trash.
 
 ---
 

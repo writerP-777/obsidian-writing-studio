@@ -912,11 +912,11 @@
     "mergeTitle": "섹션 합치기",
     "mergeMessage": "\"{{first}}\"과(와) \"{{second}}\"이(가) \"{{first}}\"이라는 하나의 섹션이 됩니다.",
     "mergeHeadingToggle": "이어지는 자리에 \"{{second}}\"을(를) 제목으로 추가",
-    "mergeTrashHint": "두 번째 파일은 휴지통으로 이동하므로 되돌릴 수 있습니다.",
+    "mergeTrashHint": "두 번째 파일은 그 뒤 Obsidian의 \"파일 삭제\" 설정에 따라 제거됩니다.",
     "mergeBtn": "합치기",
-    "mergeDone": "합쳤습니다. \"{{second}}\"은(는) 휴지통에 있습니다.",
-    "mergeUndone": "합치지 않았습니다. \"{{second}}\"을(를) 휴지통으로 옮길 수 없어 두 섹션 모두 그대로입니다.",
-    "mergeDoubled": "\"{{second}}\"을(를) 휴지통으로 옮길 수 없습니다. 그 내용이 이제 \"{{first}}\"의 끝에도 들어 있습니다. \"{{second}}\"을(를) 직접 삭제하지 않으면 내용이 두 번 나타납니다."
+    "mergeDone": "합쳤습니다. \"{{second}}\"은(는) 제거되었습니다.",
+    "mergeUndone": "합치지 않았습니다. \"{{second}}\"을(를) 제거할 수 없어 두 섹션 모두 그대로입니다.",
+    "mergeDoubled": "\"{{second}}\"을(를) 제거할 수 없습니다. 그 내용이 이제 \"{{first}}\"의 끝에도 들어 있습니다. \"{{second}}\"을(를) 직접 삭제하지 않으면 내용이 두 번 나타납니다."
   },
   "findReplace": {
     "title": "프로젝트에서 찾기 및 바꾸기",

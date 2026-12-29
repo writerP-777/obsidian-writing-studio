@@ -896,11 +896,11 @@
     "mergeTitle": "Merge sections",
     "mergeMessage": "\"{{first}}\" and \"{{second}}\" become one section named \"{{first}}\".",
     "mergeHeadingToggle": "Add \"{{second}}\" as a heading where the two join",
-    "mergeTrashHint": "The second file goes to the trash, so you can get it back.",
+    "mergeTrashHint": "The second file is then removed, following your \"Deleted files\" setting in Obsidian.",
     "mergeBtn": "Merge",
-    "mergeDone": "Merged. \"{{second}}\" is in the trash.",
-    "mergeUndone": "Not merged. \"{{second}}\" could not be moved to the trash, so both sections are as they were.",
-    "mergeDoubled": "\"{{second}}\" could not be moved to the trash. Its text is now also at the end of \"{{first}}\". Delete \"{{second}}\" yourself, or the text will appear twice."
+    "mergeDone": "Merged. \"{{second}}\" was removed.",
+    "mergeUndone": "Not merged. \"{{second}}\" could not be removed, so both sections are as they were.",
+    "mergeDoubled": "\"{{second}}\" could not be removed. Its text is now also at the end of \"{{first}}\". Delete \"{{second}}\" yourself, or the text will appear twice."
   },
   "findReplace": {
     "title": "Find and replace in project",

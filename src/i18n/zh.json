@@ -912,11 +912,11 @@
     "mergeTitle": "合并章节",
     "mergeMessage": "“{{first}}”和“{{second}}”将合为一个名为“{{first}}”的章节。",
     "mergeHeadingToggle": "在衔接处把“{{second}}”添加为标题",
-    "mergeTrashHint": "第二个文件会移到回收站，因此可以找回。",
+    "mergeTrashHint": "之后，第二个文件会按 Obsidian 的“删除文件设置”移除。",
     "mergeBtn": "合并",
-    "mergeDone": "已合并。“{{second}}”已在回收站中。",
-    "mergeUndone": "未合并。无法将“{{second}}”移到回收站，因此两个章节都保持原样。",
-    "mergeDoubled": "无法将“{{second}}”移到回收站。它的文字现在也在“{{first}}”的末尾。请自行删除“{{second}}”，否则这段文字会出现两次。"
+    "mergeDone": "已合并。“{{second}}”已移除。",
+    "mergeUndone": "未合并。无法移除“{{second}}”，因此两个章节都保持原样。",
+    "mergeDoubled": "无法移除“{{second}}”。它的文字现在也在“{{first}}”的末尾。请自行删除“{{second}}”，否则这段文字会出现两次。"
   },
   "findReplace": {
     "title": "在项目中查找和替换",

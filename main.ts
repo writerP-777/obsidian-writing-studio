@@ -742,8 +742,8 @@ export default class WritingStudioPlugin extends Plugin {
     ).open();
   }
 
-  // Merge the next section into this one. The second file goes to the
-  // trash by the user's "Deleted files" setting — never deleted outright.
+  // Merge the next section into this one. The second file is removed by
+  // the user's "Deleted files" setting (trash, or permanent delete).
   // If that step fails, the merge is undone (src/sectionMerge.ts) so the
   // second section's text never sits in the manuscript twice.
   mergeWithNext(first: TFile, second: TFile): void {

@@ -226,8 +226,9 @@ Prefer: *split section*. Avoid: *cut*, *break*.
 
 **Merge** (`mergeSections`, `runMerge` in `src/sectionMerge.ts`)
 The next document in the same folder is appended after one blank line; the first document's
-properties win; colliding footnote labels are renumbered in the second; the second file goes to
-the vault trash (`fileManager.trashFile`, honoring the user's "Deleted files" setting). One
+properties win; colliding footnote labels are renumbered in the second; the second file is
+removed by `fileManager.trashFile`, which follows the user's "Deleted files" setting (system
+trash, `.trash` folder, or permanent delete — so UI copy says *removed*, never *in the trash*). One
 direction only: *merge with next*. Not offered on the last document in a folder, on folders, or
 in Research. The order is write first, trash second, and never the reverse. **A failed trash
 step undoes the merge**: if `trashFile` resolves to `false` or throws and the second file is

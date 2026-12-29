@@ -912,11 +912,11 @@
     "mergeTitle": "Fusionar secciones",
     "mergeMessage": "«{{first}}» y «{{second}}» pasan a ser una sola sección llamada «{{first}}».",
     "mergeHeadingToggle": "Añadir «{{second}}» como encabezado en la unión",
-    "mergeTrashHint": "El segundo archivo va a la papelera, así que puedes recuperarlo.",
+    "mergeTrashHint": "Después, el segundo archivo se elimina según el ajuste «Archivos eliminados» de Obsidian.",
     "mergeBtn": "Fusionar",
-    "mergeDone": "Fusionado. «{{second}}» está en la papelera.",
-    "mergeUndone": "No se fusionó. «{{second}}» no se pudo mover a la papelera, así que ambas secciones quedan como estaban.",
-    "mergeDoubled": "«{{second}}» no se pudo mover a la papelera. Su texto ahora también está al final de «{{first}}». Elimina «{{second}}» tú mismo o el texto aparecerá dos veces."
+    "mergeDone": "Fusionado. «{{second}}» se eliminó.",
+    "mergeUndone": "No se fusionó. «{{second}}» no se pudo eliminar, así que ambas secciones quedan como estaban.",
+    "mergeDoubled": "«{{second}}» no se pudo eliminar. Su texto ahora también está al final de «{{first}}». Elimina «{{second}}» tú mismo o el texto aparecerá dos veces."
   },
   "findReplace": {
     "title": "Buscar y reemplazar en el proyecto",
